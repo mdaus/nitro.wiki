@@ -4,40 +4,40 @@ Run `git clone https://github.com/mdaus/nitro.git` from the command line
 
 • **What languages does NITRO support?**
 
-The core of NITRO, along with the TRE and compression plug-ins, is written in C. We currently have bindings for Java and Python. The Java bindings are considered to be fairly stable while the Python bindings are more experimental. We plan on solidifying these APIs for the 2.0 release. Please tell us if you have any feature requests∞ or if you find any bugs∞. Check out the APIs for more information.
+The core of NITRO, along with the TRE and compression plug-ins, is written in C. We currently have bindings for Java and Python. The Java bindings are considered to be fairly stable while the Python bindings are more experimental. We plan on solidifying these APIs for the 2.0 release. Please tell us if you have any feature requests∞ or if you find any bugs∞. Check out the [APIs](http://nitro-nitf.sourceforge.net/wikka.php?wakka=NitroAPI) for more information.
 
 • **Does NITRO support compression?**
 
 NITRO supports both JPEG and JPEG 2000 decompression when reading imagery. Compression, when writing, is not yet supported. This means that "round-tripping" a compressed NITF file will always result in a larger (uncompressed) output file. NITRO uses a plug-in interface for decompression, and comes shipped with both libjpeg (JPEG) and libjasper (JPEG 2000) plug-ins. If building yourself, these plug-ins are in the top-level external/ directory. Build using Waf or configure/make. The Windows installer comes with both plug-ins.
-Refer to the JPEG Decompression Plugin documentation.
+Refer to the [JPEG Decompression Plugin](http://nitro-nitf.sourceforge.net/wikka.php?wakka=LibjpegDecompressPluginDef)documentation.
 
 • **What is NITF_PLUGIN_PATH all about?**
 
-Set the NITF_PLUGIN_PATH environment variable to point to the directory containing your plug-ins (TRE and image decompression). Otherwise, the library won't be able to parse TREs or decompress imagery. You can alternatively use the PluginRegistry to load plug-ins at runtime. See the Snippets page for an example.
+Set the NITF_PLUGIN_PATH environment variable to point to the directory containing your plug-ins (TRE and image decompression). Otherwise, the library won't be able to parse TREs or decompress imagery. You can alternatively use the [Plugin Registry](http://nitro-nitf.sourceforge.net/wikka.php?wakka=PluginRegistryDef) to load plug-ins at runtime. See the [Snippets](http://nitro-nitf.sourceforge.net/wikka.php?wakka=NitroSnippets) page for an example.
 
 Update: You can now register static handlers if you don't want to use plug-ins.
 
 • **How do I build NITRO with Waf?**
 
-See Building With Waf for detailed information.
+See [Building With Waf](http://nitro-nitf.sourceforge.net/wikka.php?wakka=BuildingWithWaf) for detailed information.
 
 • **How do I build NITRO on Linux/UNIX?**
 
-See Building on Linux/UNIX for detailed information.
-Make sure to first read the page on Building With Waf to learn more about the Waf build process.
+See [Building on Linux/UNIX](http://nitro-nitf.sourceforge.net/wikka.php?wakka=BuildingLinuxUNIX) for detailed information.
+Make sure to first read the page on [Building With Waf](http://nitro-nitf.sourceforge.net/wikka.php?wakka=BuildingWithWaf) to learn more about the Waf build process.
 
 • **How do I build NITRO on Windows?**
 
-See Building on Windows for detailed information.
-Make sure to first read the page on Building With Waf to learn more about the Waf build process.
+See [Building on Windows](http://nitro-nitf.sourceforge.net/wikka.php?wakka=BuildingWindows) for detailed information.
+Make sure to first read the page on [Building With Waf](http://nitro-nitf.sourceforge.net/wikka.php?wakka=BuildingWithWaf) to learn more about the Waf build process.
 
 • **How do I build my code against NITRO within Visual Studio?**
 
-See Building with Visual Studio for detailed information.
+See ]Building with Visual Studio](http://nitro-nitf.sourceforge.net/wikka.php?wakka=BuildingVisualStudio) for detailed information.
 
 • **How do I build NITRO on Darwin?**
 
-Make sure to first read the page on Building With Waf to learn more about the Waf build process.
+Make sure to first read the page on [Building With Waf](http://nitro-nitf.sourceforge.net/wikka.php?wakka=BuildingWithWaf) to learn more about the Waf build process.
 If you are on a powerpc, your build should work properly -- just configure and make. The 1.5 code doesnt yet support universal binaries, though the 2.0 branch will. The DSOs will still be suffixed 'so' instead of 'dylib.' That is because the library checks for that extension currently. However, it should still work just fine.
 
 The intel macs will need an additional configure case statement inside of build/conf/configure.apple.in. which they do not currently have. We expect this to be resolved for 2.0. To build on the intel macs, copy the linux version and modify the name accordingly and the code will probably build. 
@@ -48,17 +48,17 @@ The C library works on most systems, so there is a good chance if you can give t
 
 • **How do I build the Java library?**
 
-See Building the Java library for detailed information.
+See [Building the Java library](http://nitro-nitf.sourceforge.net/wikka.php?wakka=BuildingJava) for detailed information.
 
 • **How do I build the Python bindings?**
 
-See Building the Python bindings for detailed information.
+See [Building the Python bindings](http://nitro-nitf.sourceforge.net/wikka.php?wakka=BuildingPython) for detailed information.
 
 • **How do I use the Java library?**
 
-
  First, you have to build it. See the sections on building for more information. Once both the JNI library and the Java library are built, you are ready to go. You can use the Java library much like any other open source Java library. If you are using an IDE, such as Eclipse or IntelliJ Idea, you can just include the NITRO jar in your build path. When running an application that requires NITRO, make sure to add the following to your VM arguments:
 `-Djava.library.path=$PATH_TO_JNI_DLL_DIR`
+
 Where $PATH_TO_JNI_DLL_DIR is the directory where nitf.jni-c.dll (or libnitf.jni-c.so on Linux) is located.
 
  Note: Depending on how you retrieve image data, you may need to increase the Java heap size. We recommend that you retrieve data in small window chunks to keep the memory footprint low.
@@ -67,7 +67,7 @@ Where $PATH_TO_JNI_DLL_DIR is the directory where nitf.jni-c.dll (or libnitf.jni
 
 There are a few ways to get both the C and Java APIs.
 
-*Online: NITRO API page
+*Online: [NITRO API page](http://nitro-nitf.sourceforge.net/wikka.php?wakka=NitroAPI)
 
 *Generate yourself:
 * C API:
@@ -99,7 +99,7 @@ Some fields in the library are figured out by the writer as it is writing. These
 
 Even though the library ships with a large number of plugins, you may find that you need to support a TRE that we do not already handle. If the specification is available to us, you can put a feature request in our issue tracker, and we will try to get around to it as soon as possible.
 
- If you want to implement the TRE support, you just need to write a very short file that describes the TRE. If you have a look in the C library's shared/ directory, you can see how to add one, or you can check out our snippets to get an idea of how to do one. There are examples for 
+ If you want to implement the TRE support, you just need to write a very short file that describes the TRE. If you have a look in the C library's shared/ directory, you can see how to add one, or you can check out our [snippets](http://nitro-nitf.sourceforge.net/wikka.php?wakka=NitroSnippets) to get an idea of how to do one. There are examples for 
  simple and complex plugin creation.
 
 • **The implementation of a plugin does not match the description in the spec. What should I do?**
