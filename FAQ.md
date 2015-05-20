@@ -1,6 +1,6 @@
 • **Where can I get the code?**
 
-Run 'git clone https://github.com/mdaus/nitro.git' from the command line
+Run `git clone https://github.com/mdaus/nitro.git` from the command line
 
 • **What languages does NITRO support?**
 
