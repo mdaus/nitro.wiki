@@ -70,11 +70,11 @@ There are a few ways to get both the C and Java APIs.
 Online: NITRO API page
 
 Generate yourself:
-* C API
+* C API:
 `cd c/nitf`, then
  `doxygen`
 
-* Java API 
+* Java API: 
 Maven: `cd java/nitf`, then
          `maven javadoc`
 Ant: `cd java/nitf`, then
