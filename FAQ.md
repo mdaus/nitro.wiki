@@ -67,19 +67,19 @@ Where $PATH_TO_JNI_DLL_DIR is the directory where nitf.jni-c.dll (or libnitf.jni
 
 There are a few ways to get both the C and Java APIs.
 
-Online: NITRO API page
+*Online: NITRO API page
 
-Generate yourself:
+*Generate yourself:
 * C API:
 `cd c/nitf`, then
  `doxygen`
 
 * Java API: 
-Maven: `cd java/nitf`, then
+*Maven: `cd java/nitf`, then
          `maven javadoc`
-Ant: `cd java/nitf`, then
+*Ant: `cd java/nitf`, then
       `ant javadoc`
-Installers:
+*Installers:
 The Windows installer is now bundled w/the C and Java API documentation. (The linux java binaries also come bundled with the respective docs).
 
 • **What fields are automatically composed during writes?**
