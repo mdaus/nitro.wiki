@@ -66,9 +66,14 @@ Where $PATH_TO_JNI_DLL_DIR is the directory where nitf.jni-c.dll (or libnitf.jni
 • **Where is the API? Can I generate it myself for offline use?**
 
 There are a few ways to get both the C and Java APIs.
-* Online: NITRO API page
+
+Online: NITRO API page
+
+Generate yourself:
+* C API
 `cd c/nitf`, then
  `doxygen`
+
 * Java API 
 Maven: `cd java/nitf`, then
          `maven javadoc`
