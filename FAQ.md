@@ -9,7 +9,7 @@ The core of NITRO, along with the TRE and compression plug-ins, is written in C.
 • **Does NITRO support compression?**
 
 NITRO supports both JPEG and JPEG 2000 decompression when reading imagery. Compression, when writing, is not yet supported. This means that "round-tripping" a compressed NITF file will always result in a larger (uncompressed) output file. NITRO uses a plug-in interface for decompression, and comes shipped with both libjpeg (JPEG) and libjasper (JPEG 2000) plug-ins. If building yourself, these plug-ins are in the top-level external/ directory. Build using Waf or configure/make. The Windows installer comes with both plug-ins.
-Refer to the [JPEG Decompression Plugin](http://nitro-nitf.sourceforge.net/wikka.php?wakka=LibjpegDecompressPluginDef)documentation.
+Refer to the [JPEG Decompression Plugin](http://nitro-nitf.sourceforge.net/wikka.php?wakka=LibjpegDecompressPluginDef) documentation.
 
 • **What is NITF_PLUGIN_PATH all about?**
 
