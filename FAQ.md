@@ -4,7 +4,7 @@ Run `git clone https://github.com/mdaus/nitro.git` from the command line
 
 • **What languages does NITRO support?**
 
-The core of NITRO, along with the TRE and compression plug-ins, is written in C. We currently have bindings for Java and Python. The Java bindings are considered to be fairly stable while the Python bindings are more experimental. We plan on solidifying these APIs for the 2.0 release. Please tell us if you have any feature requests∞ or if you find any bugs∞. Check out the [APIs](http://nitro-nitf.sourceforge.net/wikka.php?wakka=NitroAPI) for more information.
+The core of NITRO, along with the TRE and compression plug-ins, is written in C. We currently have bindings for Java and Python. The Java bindings are considered to be fairly stable while the Python bindings are more experimental. We plan on solidifying these APIs for the 2.0 release. Please tell us if you have any feature requests∞ or if you find any bugs∞. Check out the [APIs](https://github.com/mdaus/nitro/wiki/NitroAPI-links) for more information.
 
 • **Does NITRO support compression?**
 
