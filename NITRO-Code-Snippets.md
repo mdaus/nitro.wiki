@@ -100,49 +100,7 @@ This page contains snippets of code, and sometimes mini-tutorials showing how to
 </li><li> Prints all header metadata to stdout
 </li></ul></li><li> <a class="ext" href="http://nitro-nitf.svn.sourceforge.net/viewvc/nitro-nitf/trunk/python/nitf/src/test/python/nitf_extract.py?view=markup">nitf_extract.py</a><span class="exttail">&#8734;</span>
 <ul><li> Shows how to read image data and save to a file
-</li><li> Extracts all image bands to disk</div>
-				<div class="commentsheader">
-				<p>There are 562 comments on this page. 				[<a href="http://nitro-nitf.sourceforge.net/wikka.php?wakka=NitroSnippets&amp;show_comments=1#comments">Display comments</a>]</p>
-				</div>
-				<div class="footer">
-<form action="http://nitro-nitf.sourceforge.net/wikka.php?wakka=NitroSnippets" id="form_c2b696fff2">
-<fieldset class="hidden">
-	<input type="hidden" name="wakka" value="TextSearch" />
-</fieldset>
-<a href="http://nitro-nitf.sourceforge.net/wikka.php?wakka=NitroSnippets/history" title="Click to view recent edits to this page">Page History</a> ::
-<a class="datetime" href="http://nitro-nitf.sourceforge.net/wikka.php?wakka=NitroSnippets/revisions" title="Click to view recent revisions list for this page">2014-07-28 15:20:09</a> <a href="http://nitro-nitf.sourceforge.net/wikka.php?wakka=NitroSnippets/revisions.xml" title="Click to display a feed with the latest revisions to this page."><img src="images/xml.png" class="icon" width="36" height="14" alt="feed icon" /></a> ::
-Owner: <a href="http://nitro-nitf.sourceforge.net/wikka.php?wakka=NitroAdmin">NitroAdmin</a> ::
-
- 
-Search: <input name="phrase" size="15" class="searchbox" />
-</form>
-</div>
-<div class="smallprint">
-<a class="ext" href="http://validator.w3.org/check/referer">Valid XHTML 1.0 Transitional</a><span class="exttail">&#8734;</span> ::
-<a class="ext" href="http://jigsaw.w3.org/css-validator/check/referer">Valid CSS</a><span class="exttail">&#8734;</span> ::
-Powered by <a class="ext" href="http://wikkawiki.org/">Wikka Wakka Wiki 1.1.6.4</a><span class="exttail">&#8734;</span></div>
-<div style="float:left;">
-<a href="http://sourceforge.net/" target="_blank" title="The world's largest development and download repository of Open Source code and applications"><img style="width: 151px; height: 38px;" src="http://web.sourceforge.com/images/footer/source.gif" alt="SourceForge.net" class="pad28" border="0" height="38" width="151"></a>
-</div>
-<div class="smallprint">Page was generated in 0.1065 seconds</div>
-<script type="text/javascript">
-var gaJsHost = (("https:" == document.location.protocol) ? "https://ssl." : "http://www.");
-document.write(unescape("%3Cscript src='" + gaJsHost + "google-analytics.com/ga.js' type='text/javascript'%3E%3C/script%3E"));
-</script>
-<script type="text/javascript">
-var pageTracker = _gat._getTracker("UA-3779761-1");
-pageTracker._initData();
-pageTracker._trackPageview();
-</script>
-<script type="text/javascript">
-var pkBaseURL = (("https:" == document.location.protocol) ? "https://apps.sourceforge.net/piwik/nitro-nitf/" : "http://apps.sourceforge.net/piwik/nitro-nitf/");
-document.write(unescape("%3Cscript src='" + pkBaseURL + "piwik.js' type='text/javascript'%3E%3C/script%3E"));
-</script><script type="text/javascript">
-piwik_action_name = '';
-piwik_idsite = 1;
-piwik_url = pkBaseURL + "piwik.php";
-piwik_log(piwik_action_name, piwik_idsite, piwik_url);
-</script>
+</li>
 <object><noscript><p><img src="http://apps.sourceforge.net/piwik/nitro-nitf/piwik.php?idsite=1" alt="piwik"/></p></noscript></object>
 </body>
 </html>
