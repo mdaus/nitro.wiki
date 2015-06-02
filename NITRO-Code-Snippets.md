@@ -1,6 +1,8 @@
 This page contains snippets of code, and sometimes mini-tutorials showing how to use portions of the NITRO API. The snippets are not necessarily full programs, but they are chunks of code that developers can use to learn the basic functionality. The page is divided into sections for each released binding (currently C and Java) and for each version of the library.
 
+
 Listing
+
 ***
 
 Read in a NITF Record 
@@ -84,14 +86,18 @@ o	2.0 C
 ImageReader Optimizations 
 o	2.0 C 
 
+
 Full Samples
+
 ***
 
 C 
 o	a JPEG and putting it into an image segment as compressed data 
 o	Our test cases currently serve the dual-purpose of also being examples for how to use the library 
+
 JAVA
 o	You can find Java samples in the repository here∞: 
+
 PYTHON
 nitf_print.py∞ 
 o	Shows how to access different components of the NITF Record 
