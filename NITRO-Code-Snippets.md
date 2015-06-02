@@ -1,29 +1,3 @@
-<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "http://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
-<html xmlns="http://www.w3.org/1999/xhtml">
-<head>
-	<title>NITRO Wiki: NITRO Code Snippets</title>
-	<base href="http://nitro-nitf.sourceforge.net/" />
-		<meta http-equiv="Content-Type" content="text/html; charset=iso-8859-1" />
-	<meta name="keywords" content="" />
-	<meta name="description" content="" />
-	<link rel="stylesheet" type="text/css" href="css/wikka.css?1.1.6.4" />
-	<link rel="stylesheet" type="text/css" href="css/print.css" media="print" />
-	<link rel="icon" href="images/favicon.ico" type="image/x-icon" />
-	<link rel="shortcut icon" href="images/favicon.ico" type="image/x-icon" />
-	<link rel="alternate" type="application/rss+xml" title="NITRO Wiki: revisions for NitroSnippets (RSS)" href="http://nitro-nitf.sourceforge.net/wikka.php?wakka=NitroSnippets/revisions.xml" />
-	<link rel="alternate" type="application/rss+xml" title="NITRO Wiki: recently edited pages (RSS)" href="http://nitro-nitf.sourceforge.net/wikka.php?wakka=NitroSnippets/recentchanges.xml" />
-</head>
-<body  >
-<div class="header">
-	<h2><a id="homepage_link" href="http://nitro-nitf.sourceforge.net/wikka.php?wakka=HomePage">NITRO Wiki</a> : <a href="http://nitro-nitf.sourceforge.net/wikka.php?wakka=NitroSnippets/backlinks" title="Display a list of pages linking to NitroSnippets">NitroSnippets</a></h2>
-	<a href="http://nitro-nitf.sourceforge.net/wikka.php?wakka=HomePage">HomePage</a> ::
-	<a href="http://nitro-nitf.sourceforge.net/wikka.php?wakka=CategoryCategory">Categories</a> :: <a href="http://nitro-nitf.sourceforge.net/wikka.php?wakka=PageIndex">PageIndex</a> ::  <a href="http://nitro-nitf.sourceforge.net/wikka.php?wakka=RecentChanges">RecentChanges</a> :: <a href="http://nitro-nitf.sourceforge.net/wikka.php?wakka=RecentlyCommented">RecentlyCommented</a> :: <a href="http://nitro-nitf.sourceforge.net/wikka.php?wakka=UserSettings">Login/Register</a> 	
-</div>
-
-<!--starting page content-->
-<div class="page">
-<h4>NITRO Code Snippets</h4>
-
 <br />
 This page contains snippets of code, and sometimes mini-tutorials showing how to use portions of the NITRO API.  The snippets are not necessarily full programs, but they are chunks of code that developers can use to learn the basic functionality.  The page is divided into sections for each released binding (currently C and Java) and for each version of the library.<br />
 <div class="indent"><br />
