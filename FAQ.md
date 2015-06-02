@@ -9,11 +9,11 @@ The core of NITRO, along with the TRE and compression plug-ins, is written in C.
 • **Does NITRO support compression?**
 
 NITRO supports both JPEG and JPEG 2000 decompression when reading imagery. Compression, when writing, is not yet supported. This means that "round-tripping" a compressed NITF file will always result in a larger (uncompressed) output file. NITRO uses a plug-in interface for decompression, and comes shipped with both libjpeg (JPEG) and libjasper (JPEG 2000) plug-ins. If building yourself, these plug-ins are in the top-level external/ directory. Build using Waf or configure/make. The Windows installer comes with both plug-ins.
-Refer to the [JPEG Decompression Plugin](http://nitro-nitf.sourceforge.net/wikka.php?wakka=LibjpegDecompressPluginDef) documentation.
+Refer to the [JPEG Decompression Plugin](https://github.com/mdaus/nitro/wiki/JPEG-Decompression-Plugin) documentation.
 
 • **What is NITF_PLUGIN_PATH all about?**
 
-Set the NITF_PLUGIN_PATH environment variable to point to the directory containing your plug-ins (TRE and image decompression). Otherwise, the library won't be able to parse TREs or decompress imagery. You can alternatively use the [Plugin Registry](http://nitro-nitf.sourceforge.net/wikka.php?wakka=PluginRegistryDef) to load plug-ins at runtime. See the [Snippets](http://nitro-nitf.sourceforge.net/wikka.php?wakka=NitroSnippets) page for an example.
+Set the NITF_PLUGIN_PATH environment variable to point to the directory containing your plug-ins (TRE and image decompression). Otherwise, the library won't be able to parse TREs or decompress imagery. You can alternatively use the [Plugin Registry](https://github.com/mdaus/nitro/wiki/Plugin-Registry) to load plug-ins at runtime. See the [Snippets](http://nitro-nitf.sourceforge.net/wikka.php?wakka=NitroSnippets) page for an example.
 
 Update: You can now register static handlers if you don't want to use plug-ins.
 
