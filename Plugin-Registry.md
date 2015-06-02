@@ -3,4 +3,4 @@
 
  This object is created on first use. If created, it is destroyed at exit time. The registry contains three sets of information as 'dispatch tables.' These tables are hashes, with a key representing the name of the plugin (known as the plugin identifier), along with a handle to the plugin itself. During reading, the Reader object uses this component to load known TREs into the hash table.
 
- A number of API methods exist in this component, allowing developers to access the object directly. They are documented on the [Code Snippets](http://nitro-nitf.sourceforge.net/wikka.php?wakka=NitroSnippets) page, and in the Doxygen.
+ A number of API methods exist in this component, allowing developers to access the object directly. They are documented on the [Code Snippets](https://github.com/mdaus/nitro/wiki/NITRO-Code-Snippets) page, and in the Doxygen.
