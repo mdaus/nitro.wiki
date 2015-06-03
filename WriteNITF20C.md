@@ -114,7 +114,7 @@ In our next step, let's add an image to the NITF.<br />
 <br />
 <br />
 At this point, all we've done is add an <a href="https://github.com/mdaus/nitro/wiki/ImageSegmentDef">ImageSegment</a> to the record, along with fairly uncomplicated subheader data. It is now that we need to decide <em>what</em> we are going to put into this segment.<br />
-In the <a class="ext" href="http://nitro-nitf.svn.sourceforge.net/viewvc/nitro-nitf/trunk/c/nitf/tests/test_create_nitf.c">full example</a><span class="exttail">&#8734;</span> in subversion, I just use an image from a static memory buffer. You can also read your image<br />
+In the <a class="ext" href="https://github.com/mdaus/nitro">full example</a><span class="exttail">&#8734;</span> in subversion, I just use an image from a static memory buffer. You can also read your image<br />
 data from file.<br />
 <br />
 So, for this example, assume you have a 3-band RGB image already in memory. The memory is assumed to be in band-interleaved by pixel (so, the data is organized as such: B1P1, B2P1, B3P1, etc.).<br />
@@ -310,7 +310,7 @@ Finally, all you need to do is attach the <a class="missingpage" href="http://ni
 <br />
 As always, make sure to do proper cleanup along the way. The only objects that need to be cleaned up by you is the top level Record object, and the "Actor" objects (Reader, Writer).<br />
 <br />
-The full source for this example can be found here: <a class="ext" href="http://nitro-nitf.svn.sourceforge.net/viewvc/nitro-nitf/trunk/c/nitf/tests/test_create_nitf.c">http://nitro-nitf.svn.sourceforge.net/viewvc/nitro-nitf/trunk/c/nitf/tests/test_create_nitf.c</a><span class="exttail">&#8734;</span><br />
+The full source for this example can be found here: <a class="ext" href="https://github.com/mdaus/nitro">https://github.com/mdaus/nitro</a><span class="exttail">&#8734;</span><br />
 <br />
 Thanks!<br />
 The NITRO Team
