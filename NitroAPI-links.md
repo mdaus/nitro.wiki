@@ -35,7 +35,7 @@ This page contains links to the generated NITRO API documentation.	<br />
 <br />
 - Javadocs<br />
 <ul><li> <a class="ext" href="https://github.com/mdaus/nitro/wiki/Java-API-V-1.5-Nitro">1.5</a><span class="exttail">&#8734;</span>
-</li><li> <a class="ext" href="http://nitro-nitf.sourceforge.net/apidocs/java/2.0/">2.0</a><span class="exttail">&#8734;</span>
+</li><li> <a class="ext" href="https://github.com/mdaus/nitro/wiki/Java-API-V-2.0-Nitro">2.0</a><span class="exttail">&#8734;</span>
 </li><li> <a class="ext" href="http://nitro-nitf.sourceforge.net/apidocs/c/2.5java/">2.5</a><span class="exttail">&#8734;</span></li></ul>
 <br />
 - Python pydoc<br />
