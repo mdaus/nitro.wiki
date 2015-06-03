@@ -90,7 +90,7 @@ Package nitf
 <TD>Represents a source of an image band</TD>
 </TR>
 <TR BGCOLOR="white" CLASS="TableRowColor">
-<TD WIDTH="15%"><B><A HREF="../nitf/BlockingInfo.html" title="class in nitf">BlockingInfo</A></B></TD>
+<TD WIDTH="15%"><B><A HREF="https://github.com/mdaus/nitro/wiki/BlockingInfo-Java-1.5" title="class in nitf">BlockingInfo</A></B></TD>
 <TD>A representation of the blocking information used
  in the library.</TD>
 </TR>
