@@ -3,46 +3,46 @@
 
 <table width="100%" cellspacing=0 cellpadding=2 border=0 summary="heading">
 <tr bgcolor="#7799ee">
-<td valign=bottom>&nbsp;<br>
-<font color="#ffffff" face="helvetica, arial">&nbsp;<br><big><big><strong>nitf</strong></big></big></font></td
+<td valign=bottom> <br>
+<font color="#ffffff" face="helvetica, arial"> <br><big><big><strong>nitf</strong></big></big></font></td
 ><td align=right valign=bottom
 ><font color="#ffffff" face="helvetica, arial"><br></font></td></tr></table>
-*&nbsp;This&nbsp;file&nbsp;is&nbsp;part&nbsp;of&nbsp;NITRO<br>
-*&nbsp;=========================================================================<br>
-*&nbsp;<br>
-*&nbsp;(C)&nbsp;Copyright&nbsp;2004&nbsp;-&nbsp;2008,&nbsp;General&nbsp;Dynamics&nbsp;-&nbsp;Advanced&nbsp;Information&nbsp;Systems<br>
+* This file is part of NITRO<br>
+* =========================================================================<br>
+* <br>
+* (C) Copyright 2004 - 2008, General Dynamics - Advanced Information Systems<br>
 *<br>
-*&nbsp;NITRO&nbsp;is&nbsp;free&nbsp;software;&nbsp;you&nbsp;can&nbsp;redistribute&nbsp;it&nbsp;and/or&nbsp;modify<br>
-*&nbsp;it&nbsp;under&nbsp;the&nbsp;terms&nbsp;of&nbsp;the&nbsp;GNU&nbsp;Lesser&nbsp;General&nbsp;Public&nbsp;License&nbsp;as&nbsp;published&nbsp;by<br>
-*&nbsp;the&nbsp;Free&nbsp;Software&nbsp;Foundation;&nbsp;either&nbsp;version&nbsp;3&nbsp;of&nbsp;the&nbsp;License,&nbsp;or<br>
-*&nbsp;(at&nbsp;your&nbsp;option)&nbsp;any&nbsp;later&nbsp;version.<br>
+* NITRO is free software; you can redistribute it and/or modify<br>
+* it under the terms of the GNU Lesser General Public License as published by<br>
+* the Free Software Foundation; either version 3 of the License, or<br>
+* (at your option) any later version.<br>
 *<br>
-*&nbsp;This&nbsp;program&nbsp;is&nbsp;distributed&nbsp;in&nbsp;the&nbsp;hope&nbsp;that&nbsp;it&nbsp;will&nbsp;be&nbsp;useful,<br>
-*&nbsp;but&nbsp;WITHOUT&nbsp;ANY&nbsp;WARRANTY;&nbsp;without&nbsp;even&nbsp;the&nbsp;implied&nbsp;warranty&nbsp;of<br>
-*&nbsp;MERCHANTABILITY&nbsp;or&nbsp;FITNESS&nbsp;FOR&nbsp;A&nbsp;PARTICULAR&nbsp;PURPOSE.&nbsp;&nbsp;See&nbsp;the<br>
-*&nbsp;GNU&nbsp;Lesser&nbsp;General&nbsp;Public&nbsp;License&nbsp;for&nbsp;more&nbsp;details.<br>
+* This program is distributed in the hope that it will be useful,<br>
+* but WITHOUT ANY WARRANTY; without even the implied warranty of<br>
+* MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.  See the<br>
+* GNU Lesser General Public License for more details.<br>
 *<br>
-*&nbsp;You&nbsp;should&nbsp;have&nbsp;received&nbsp;a&nbsp;copy&nbsp;of&nbsp;the&nbsp;GNU&nbsp;Lesser&nbsp;General&nbsp;Public&nbsp;<br>
-*&nbsp;License&nbsp;along&nbsp;with&nbsp;this&nbsp;program;&nbsp;if&nbsp;not,&nbsp;If&nbsp;not,&nbsp;<br>
-*&nbsp;see&nbsp;&lt;<a href="http://www.gnu.org/licenses/">http://www.gnu.org/licenses/</a>&gt;.<br>
+* You should have received a copy of the GNU Lesser General Public <br>
+* License along with this program; if not, If not, <br>
+* see &lt;<a href="http://www.gnu.org/licenses/">http://www.gnu.org/licenses/</a>&gt;.<br>
 *<br>
 *</tt></p>
 <p>
 <table width="100%" cellspacing=0 cellpadding=2 border=0 summary="section">
 <tr bgcolor="#aa55cc">
-<td colspan=3 valign=bottom>&nbsp;<br>
+<td colspan=3 valign=bottom> <br>
 <font color="#ffffff" face="helvetica, arial"><big><strong>Package Contents</strong></big></font></td></tr>
     
-<tr><td bgcolor="#aa55cc"><tt>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</tt></td><td>&nbsp;</td>
+<tr><td bgcolor="#aa55cc"><tt>      </tt></td><td> </td>
 <td width="100%"><table width="100%" summary="list"><tr><td width="25%" valign=top><a href="nitf._nitropy.html">_nitropy</a><br>
 </td><td width="25%" valign=top><a href="nitf.nitropy.html">nitropy</a><br>
 </td><td width="25%" valign=top></td><td width="25%" valign=top></td></tr></table></td></tr></table><p>
 <table width="100%" cellspacing=0 cellpadding=2 border=0 summary="section">
 <tr bgcolor="#ee77aa">
-<td colspan=3 valign=bottom>&nbsp;<br>
+<td colspan=3 valign=bottom> <br>
 <font color="#ffffff" face="helvetica, arial"><big><strong>Classes</strong></big></font></td></tr>
     
-<tr><td bgcolor="#ee77aa"><tt>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</tt></td><td>&nbsp;</td>
+<tr><td bgcolor="#ee77aa"><tt>      </tt></td><td> </td>
 <td width="100%"><dl>
 <dt><font face="helvetica, arial"><a href="nitf.html#ComponentInfo">ComponentInfo</a>
 </font></dt><dt><font face="helvetica, arial"><a href="nitf.html#DataSource">DataSource</a>
@@ -118,12 +118,12 @@
  <p>
 <table width="100%" cellspacing=0 cellpadding=2 border=0 summary="section">
 <tr bgcolor="#ffc8d8">
-<td colspan=3 valign=bottom>&nbsp;<br>
+<td colspan=3 valign=bottom> <br>
 <font color="#000000" face="helvetica, arial"><a name="BandSource">class <strong>BandSource</strong></a>(<a href="nitf.html#DataSource">DataSource</a>)</font></td></tr>
     
-<tr bgcolor="#ffc8d8"><td rowspan=2><tt>&nbsp;&nbsp;&nbsp;</tt></td>
-<td colspan=2><tt>Base&nbsp;<a href="#BandSource">BandSource</a>&nbsp;class<br>&nbsp;</tt></td></tr>
-<tr><td>&nbsp;</td>
+<tr bgcolor="#ffc8d8"><td rowspan=2><tt>   </tt></td>
+<td colspan=2><tt>Base <a href="#BandSource">BandSource</a> class<br> </tt></td></tr>
+<tr><td> </td>
 <td width="100%">Methods defined here:<br>
 <dl><dt><a name="BandSource-__del__"><strong>__del__</strong></a>(self)</dt></dl>
 
@@ -136,10 +136,10 @@ Methods inherited from <a href="nitf.html#DataSource">DataSource</a>:<br>
 </td></tr></table> <p>
 <table width="100%" cellspacing=0 cellpadding=2 border=0 summary="section">
 <tr bgcolor="#ffc8d8">
-<td colspan=3 valign=bottom>&nbsp;<br>
+<td colspan=3 valign=bottom> <br>
 <font color="#000000" face="helvetica, arial"><a name="ComponentInfo">class <strong>ComponentInfo</strong></a></font></td></tr>
     
-<tr><td bgcolor="#ffc8d8"><tt>&nbsp;&nbsp;&nbsp;</tt></td><td>&nbsp;</td>
+<tr><td bgcolor="#ffc8d8"><tt>   </tt></td><td> </td>
 <td width="100%">Methods defined here:<br>
 <dl><dt><a name="ComponentInfo-__init__"><strong>__init__</strong></a>(self, ref)</dt></dl>
 
@@ -152,30 +152,30 @@ Methods inherited from <a href="nitf.html#DataSource">DataSource</a>:<br>
 </td></tr></table> <p>
 <table width="100%" cellspacing=0 cellpadding=2 border=0 summary="section">
 <tr bgcolor="#ffc8d8">
-<td colspan=3 valign=bottom>&nbsp;<br>
+<td colspan=3 valign=bottom> <br>
 <font color="#000000" face="helvetica, arial"><a name="DESegment">class <strong>DESegment</strong></a>(<a href="nitf.html#RecordSegment">RecordSegment</a>)</font></td></tr>
     
-<tr bgcolor="#ffc8d8"><td rowspan=2><tt>&nbsp;&nbsp;&nbsp;</tt></td>
-<td colspan=2><tt>#NITF&nbsp;<a href="#DESegment">DESegment</a>&nbsp;class<br>&nbsp;</tt></td></tr>
-<tr><td>&nbsp;</td>
+<tr bgcolor="#ffc8d8"><td rowspan=2><tt>   </tt></td>
+<td colspan=2><tt>#NITF <a href="#DESegment">DESegment</a> class<br> </tt></td></tr>
+<tr><td> </td>
 <td width="100%">Methods defined here:<br>
 <dl><dt><a name="DESegment-__init__"><strong>__init__</strong></a>(self, ref)</dt></dl>
 
 <hr>
 Methods inherited from <a href="nitf.html#RecordSegment">RecordSegment</a>:<br>
-<dl><dt><a name="DESegment-__getitem__"><strong>__getitem__</strong></a>(self, key)</dt><dd><tt>Forward&nbsp;to&nbsp;the&nbsp;SubHeader</tt></dd></dl>
+<dl><dt><a name="DESegment-__getitem__"><strong>__getitem__</strong></a>(self, key)</dt><dd><tt>Forward to the SubHeader</tt></dd></dl>
 
-<dl><dt><a name="DESegment-__str__"><strong>__str__</strong></a>(self)</dt><dd><tt>Forward&nbsp;to&nbsp;the&nbsp;SubHeader</tt></dd></dl>
+<dl><dt><a name="DESegment-__str__"><strong>__str__</strong></a>(self)</dt><dd><tt>Forward to the SubHeader</tt></dd></dl>
 
 </td></tr></table> <p>
 <table width="100%" cellspacing=0 cellpadding=2 border=0 summary="section">
 <tr bgcolor="#ffc8d8">
-<td colspan=3 valign=bottom>&nbsp;<br>
+<td colspan=3 valign=bottom> <br>
 <font color="#000000" face="helvetica, arial"><a name="DESubheader">class <strong>DESubheader</strong></a>(<a href="nitf.html#Header">Header</a>)</font></td></tr>
     
-<tr bgcolor="#ffc8d8"><td rowspan=2><tt>&nbsp;&nbsp;&nbsp;</tt></td>
-<td colspan=2><tt>#NITF&nbsp;<a href="#DESubheader">DESubheader</a>&nbsp;class<br>&nbsp;</tt></td></tr>
-<tr><td>&nbsp;</td>
+<tr bgcolor="#ffc8d8"><td rowspan=2><tt>   </tt></td>
+<td colspan=2><tt>#NITF <a href="#DESubheader">DESubheader</a> class<br> </tt></td></tr>
+<tr><td> </td>
 <td width="100%"><dl><dt>Method resolution order:</dt>
 <dd><a href="nitf.html#DESubheader">DESubheader</a></dd>
 <dd><a href="nitf.html#Header">Header</a></dd>
@@ -191,21 +191,21 @@ Methods inherited from <a href="nitf.html#Header">Header</a>:<br>
 Methods inherited from <a href="nitf.html#FieldHeader">FieldHeader</a>:<br>
 <dl><dt><a name="DESubheader-__contains__"><strong>__contains__</strong></a>(self, key)</dt></dl>
 
-<dl><dt><a name="DESubheader-__getitem__"><strong>__getitem__</strong></a>(self, key)</dt><dd><tt>Provide&nbsp;container&nbsp;get</tt></dd></dl>
+<dl><dt><a name="DESubheader-__getitem__"><strong>__getitem__</strong></a>(self, key)</dt><dd><tt>Provide container get</tt></dd></dl>
 
-<dl><dt><a name="DESubheader-__setitem__"><strong>__setitem__</strong></a>(self, key, value)</dt><dd><tt>Provide&nbsp;the&nbsp;container&nbsp;'set'&nbsp;functionality</tt></dd></dl>
+<dl><dt><a name="DESubheader-__setitem__"><strong>__setitem__</strong></a>(self, key, value)</dt><dd><tt>Provide the container 'set' functionality</tt></dd></dl>
 
 <dl><dt><a name="DESubheader-__str__"><strong>__str__</strong></a>(self)</dt></dl>
 
 </td></tr></table> <p>
 <table width="100%" cellspacing=0 cellpadding=2 border=0 summary="section">
 <tr bgcolor="#ffc8d8">
-<td colspan=3 valign=bottom>&nbsp;<br>
+<td colspan=3 valign=bottom> <br>
 <font color="#000000" face="helvetica, arial"><a name="DataSource">class <strong>DataSource</strong></a></font></td></tr>
     
-<tr bgcolor="#ffc8d8"><td rowspan=2><tt>&nbsp;&nbsp;&nbsp;</tt></td>
-<td colspan=2><tt>Base&nbsp;<a href="#DataSource">DataSource</a>&nbsp;class<br>&nbsp;</tt></td></tr>
-<tr><td>&nbsp;</td>
+<tr bgcolor="#ffc8d8"><td rowspan=2><tt>   </tt></td>
+<td colspan=2><tt>Base <a href="#DataSource">DataSource</a> class<br> </tt></td></tr>
+<tr><td> </td>
 <td width="100%">Methods defined here:<br>
 <dl><dt><a name="DataSource-__del__"><strong>__del__</strong></a>(self)</dt></dl>
 
@@ -216,12 +216,12 @@ Methods inherited from <a href="nitf.html#FieldHeader">FieldHeader</a>:<br>
 </td></tr></table> <p>
 <table width="100%" cellspacing=0 cellpadding=2 border=0 summary="section">
 <tr bgcolor="#ffc8d8">
-<td colspan=3 valign=bottom>&nbsp;<br>
+<td colspan=3 valign=bottom> <br>
 <font color="#000000" face="helvetica, arial"><a name="DownSampler">class <strong>DownSampler</strong></a></font></td></tr>
     
-<tr bgcolor="#ffc8d8"><td rowspan=2><tt>&nbsp;&nbsp;&nbsp;</tt></td>
-<td colspan=2><tt>Base&nbsp;<a href="#DownSampler">DownSampler</a>&nbsp;class<br>&nbsp;</tt></td></tr>
-<tr><td>&nbsp;</td>
+<tr bgcolor="#ffc8d8"><td rowspan=2><tt>   </tt></td>
+<td colspan=2><tt>Base <a href="#DownSampler">DownSampler</a> class<br> </tt></td></tr>
+<tr><td> </td>
 <td width="100%">Methods defined here:<br>
 <dl><dt><a name="DownSampler-__del__"><strong>__del__</strong></a>(self)</dt></dl>
 
@@ -230,12 +230,12 @@ Methods inherited from <a href="nitf.html#FieldHeader">FieldHeader</a>:<br>
 </td></tr></table> <p>
 <table width="100%" cellspacing=0 cellpadding=2 border=0 summary="section">
 <tr bgcolor="#ffc8d8">
-<td colspan=3 valign=bottom>&nbsp;<br>
+<td colspan=3 valign=bottom> <br>
 <font color="#000000" face="helvetica, arial"><a name="Extensions">class <strong>Extensions</strong></a></font></td></tr>
     
-<tr bgcolor="#ffc8d8"><td rowspan=2><tt>&nbsp;&nbsp;&nbsp;</tt></td>
-<td colspan=2><tt><a href="#TRE">TRE</a>&nbsp;<a href="#Extensions">Extensions</a><br>&nbsp;</tt></td></tr>
-<tr><td>&nbsp;</td>
+<tr bgcolor="#ffc8d8"><td rowspan=2><tt>   </tt></td>
+<td colspan=2><tt><a href="#TRE">TRE</a> <a href="#Extensions">Extensions</a><br> </tt></td></tr>
+<tr><td> </td>
 <td width="100%">Methods defined here:<br>
 <dl><dt><a name="Extensions-__call__"><strong>__call__</strong></a>(self)</dt></dl>
 
@@ -247,19 +247,19 @@ Methods inherited from <a href="nitf.html#FieldHeader">FieldHeader</a>:<br>
 
 <dl><dt><a name="Extensions-__len__"><strong>__len__</strong></a>(self)</dt></dl>
 
-<dl><dt><a name="Extensions-append"><strong>append</strong></a>(self, tre)</dt><dd><tt>appends&nbsp;the&nbsp;given&nbsp;<a href="#TRE">TRE</a>&nbsp;to&nbsp;this&nbsp;<a href="#Extensions">Extensions</a>&nbsp;object</tt></dd></dl>
+<dl><dt><a name="Extensions-append"><strong>append</strong></a>(self, tre)</dt><dd><tt>appends the given <a href="#TRE">TRE</a> to this <a href="#Extensions">Extensions</a> object</tt></dd></dl>
 
-<dl><dt><a name="Extensions-removeTREsByName"><strong>removeTREsByName</strong></a>(self, tag)</dt><dd><tt>removes&nbsp;all&nbsp;TREs&nbsp;with&nbsp;the&nbsp;given&nbsp;name</tt></dd></dl>
+<dl><dt><a name="Extensions-removeTREsByName"><strong>removeTREsByName</strong></a>(self, tag)</dt><dd><tt>removes all TREs with the given name</tt></dd></dl>
 
 </td></tr></table> <p>
 <table width="100%" cellspacing=0 cellpadding=2 border=0 summary="section">
 <tr bgcolor="#ffc8d8">
-<td colspan=3 valign=bottom>&nbsp;<br>
+<td colspan=3 valign=bottom> <br>
 <font color="#000000" face="helvetica, arial"><a name="Field">class <strong>Field</strong></a></font></td></tr>
     
-<tr bgcolor="#ffc8d8"><td rowspan=2><tt>&nbsp;&nbsp;&nbsp;</tt></td>
-<td colspan=2><tt>#NITF&nbsp;<a href="#Field">Field</a>&nbsp;object<br>&nbsp;</tt></td></tr>
-<tr><td>&nbsp;</td>
+<tr bgcolor="#ffc8d8"><td rowspan=2><tt>   </tt></td>
+<td colspan=2><tt>#NITF <a href="#Field">Field</a> object<br> </tt></td></tr>
+<tr><td> </td>
 <td width="100%">Methods defined here:<br>
 <dl><dt><a name="Field-__init__"><strong>__init__</strong></a>(self, ref)</dt></dl>
 
@@ -278,39 +278,39 @@ Methods inherited from <a href="nitf.html#FieldHeader">FieldHeader</a>:<br>
 </td></tr></table> <p>
 <table width="100%" cellspacing=0 cellpadding=2 border=0 summary="section">
 <tr bgcolor="#ffc8d8">
-<td colspan=3 valign=bottom>&nbsp;<br>
+<td colspan=3 valign=bottom> <br>
 <font color="#000000" face="helvetica, arial"><a name="FieldHeader">class <strong>FieldHeader</strong></a></font></td></tr>
     
-<tr bgcolor="#ffc8d8"><td rowspan=2><tt>&nbsp;&nbsp;&nbsp;</tt></td>
-<td colspan=2><tt>Base&nbsp;class&nbsp;for&nbsp;any&nbsp;<a href="#Header">Header</a>&nbsp;that&nbsp;has&nbsp;fields<br>
-&nbsp;<br>
-This&nbsp;provides&nbsp;list-based&nbsp;get&nbsp;access&nbsp;to&nbsp;the&nbsp;fields<br>
-&nbsp;<br>
+<tr bgcolor="#ffc8d8"><td rowspan=2><tt>   </tt></td>
+<td colspan=2><tt>Base class for any <a href="#Header">Header</a> that has fields<br>
+ <br>
+This provides list-based get access to the fields<br>
+ <br>
 e.g.<br>
-&gt;&gt;&gt;&nbsp;numImages&nbsp;=&nbsp;header['numImages']<br>&nbsp;</tt></td></tr>
-<tr><td>&nbsp;</td>
+&gt;&gt;&gt; numImages = header['numImages']<br> </tt></td></tr>
+<tr><td> </td>
 <td width="100%">Methods defined here:<br>
 <dl><dt><a name="FieldHeader-__contains__"><strong>__contains__</strong></a>(self, key)</dt></dl>
 
-<dl><dt><a name="FieldHeader-__getitem__"><strong>__getitem__</strong></a>(self, key)</dt><dd><tt>Provide&nbsp;container&nbsp;get</tt></dd></dl>
+<dl><dt><a name="FieldHeader-__getitem__"><strong>__getitem__</strong></a>(self, key)</dt><dd><tt>Provide container get</tt></dd></dl>
 
 <dl><dt><a name="FieldHeader-__init__"><strong>__init__</strong></a>(self, ref, field_list<font color="#909090">=None</font>)</dt></dl>
 
 <dl><dt><a name="FieldHeader-__iter__"><strong>__iter__</strong></a>(self)</dt></dl>
 
-<dl><dt><a name="FieldHeader-__setitem__"><strong>__setitem__</strong></a>(self, key, value)</dt><dd><tt>Provide&nbsp;the&nbsp;container&nbsp;'set'&nbsp;functionality</tt></dd></dl>
+<dl><dt><a name="FieldHeader-__setitem__"><strong>__setitem__</strong></a>(self, key, value)</dt><dd><tt>Provide the container 'set' functionality</tt></dd></dl>
 
 <dl><dt><a name="FieldHeader-__str__"><strong>__str__</strong></a>(self)</dt></dl>
 
 </td></tr></table> <p>
 <table width="100%" cellspacing=0 cellpadding=2 border=0 summary="section">
 <tr bgcolor="#ffc8d8">
-<td colspan=3 valign=bottom>&nbsp;<br>
+<td colspan=3 valign=bottom> <br>
 <font color="#000000" face="helvetica, arial"><a name="FileBandSource">class <strong>FileBandSource</strong></a>(<a href="nitf.html#BandSource">BandSource</a>)</font></td></tr>
     
-<tr bgcolor="#ffc8d8"><td rowspan=2><tt>&nbsp;&nbsp;&nbsp;</tt></td>
-<td colspan=2><tt><a href="#BandSource">BandSource</a>&nbsp;derived&nbsp;from&nbsp;an&nbsp;<a href="#IOHandle">IOHandle</a><br>&nbsp;</tt></td></tr>
-<tr><td>&nbsp;</td>
+<tr bgcolor="#ffc8d8"><td rowspan=2><tt>   </tt></td>
+<td colspan=2><tt><a href="#BandSource">BandSource</a> derived from an <a href="#IOHandle">IOHandle</a><br> </tt></td></tr>
+<tr><td> </td>
 <td width="100%"><dl><dt>Method resolution order:</dt>
 <dd><a href="nitf.html#FileBandSource">FileBandSource</a></dd>
 <dd><a href="nitf.html#BandSource">BandSource</a></dd>
@@ -331,23 +331,23 @@ Methods inherited from <a href="nitf.html#DataSource">DataSource</a>:<br>
 </td></tr></table> <p>
 <table width="100%" cellspacing=0 cellpadding=2 border=0 summary="section">
 <tr bgcolor="#ffc8d8">
-<td colspan=3 valign=bottom>&nbsp;<br>
+<td colspan=3 valign=bottom> <br>
 <font color="#000000" face="helvetica, arial"><a name="FileHeader">class <strong>FileHeader</strong></a>(<a href="nitf.html#Header">Header</a>)</font></td></tr>
     
-<tr bgcolor="#ffc8d8"><td rowspan=2><tt>&nbsp;&nbsp;&nbsp;</tt></td>
-<td colspan=2><tt>The&nbsp;<a href="#FileHeader">FileHeader</a>&nbsp;class<br>
-&nbsp;<br>
-Besides&nbsp;having&nbsp;list-based&nbsp;access&nbsp;to&nbsp;its&nbsp;fields,&nbsp;this&nbsp;class<br>
-also&nbsp;provides&nbsp;list-based&nbsp;access&nbsp;to&nbsp;its&nbsp;componentInfos.<br>
-&nbsp;<br>
-Supported&nbsp;keys&nbsp;are&nbsp;(case-insensitive):<br>
-&nbsp;&nbsp;&nbsp;&nbsp;imageInfo,&nbsp;graphicInfo,&nbsp;textInfo,&nbsp;labelInfo,&nbsp;dataExtensionInfo,&nbsp;reservedExtensionInfo<br>
-&nbsp;<br>
+<tr bgcolor="#ffc8d8"><td rowspan=2><tt>   </tt></td>
+<td colspan=2><tt>The <a href="#FileHeader">FileHeader</a> class<br>
+ <br>
+Besides having list-based access to its fields, this class<br>
+also provides list-based access to its componentInfos.<br>
+ <br>
+Supported keys are (case-insensitive):<br>
+    imageInfo, graphicInfo, textInfo, labelInfo, dataExtensionInfo, reservedExtensionInfo<br>
+ <br>
 e.g.<br>
-&gt;&gt;&gt;&nbsp;infoList&nbsp;=&nbsp;header['imageinfo']<br>
-&gt;&gt;&gt;&nbsp;#print&nbsp;the&nbsp;first&nbsp;component&nbsp;info&nbsp;object<br>
-&gt;&gt;&gt;&nbsp;print&nbsp;infoList[0]<br>&nbsp;</tt></td></tr>
-<tr><td>&nbsp;</td>
+&gt;&gt;&gt; infoList = header['imageinfo']<br>
+&gt;&gt;&gt; #print the first component info object<br>
+&gt;&gt;&gt; print infoList[0]<br> </tt></td></tr>
+<tr><td> </td>
 <td width="100%"><dl><dt>Method resolution order:</dt>
 <dd><a href="nitf.html#FileHeader">FileHeader</a></dd>
 <dd><a href="nitf.html#Header">Header</a></dd>
@@ -373,19 +373,19 @@ Methods defined here:<br>
 Methods inherited from <a href="nitf.html#FieldHeader">FieldHeader</a>:<br>
 <dl><dt><a name="FileHeader-__contains__"><strong>__contains__</strong></a>(self, key)</dt></dl>
 
-<dl><dt><a name="FileHeader-__setitem__"><strong>__setitem__</strong></a>(self, key, value)</dt><dd><tt>Provide&nbsp;the&nbsp;container&nbsp;'set'&nbsp;functionality</tt></dd></dl>
+<dl><dt><a name="FileHeader-__setitem__"><strong>__setitem__</strong></a>(self, key, value)</dt><dd><tt>Provide the container 'set' functionality</tt></dd></dl>
 
 <dl><dt><a name="FileHeader-__str__"><strong>__str__</strong></a>(self)</dt></dl>
 
 </td></tr></table> <p>
 <table width="100%" cellspacing=0 cellpadding=2 border=0 summary="section">
 <tr bgcolor="#ffc8d8">
-<td colspan=3 valign=bottom>&nbsp;<br>
+<td colspan=3 valign=bottom> <br>
 <font color="#000000" face="helvetica, arial"><a name="FileSecurity">class <strong>FileSecurity</strong></a>(<a href="nitf.html#FieldHeader">FieldHeader</a>)</font></td></tr>
     
-<tr bgcolor="#ffc8d8"><td rowspan=2><tt>&nbsp;&nbsp;&nbsp;</tt></td>
-<td colspan=2><tt>#NITF&nbsp;<a href="#FileSecurity">FileSecurity</a>&nbsp;class<br>&nbsp;</tt></td></tr>
-<tr><td>&nbsp;</td>
+<tr bgcolor="#ffc8d8"><td rowspan=2><tt>   </tt></td>
+<td colspan=2><tt>#NITF <a href="#FileSecurity">FileSecurity</a> class<br> </tt></td></tr>
+<tr><td> </td>
 <td width="100%">Methods defined here:<br>
 <dl><dt><a name="FileSecurity-__iter__"><strong>__iter__</strong></a>(self)</dt></dl>
 
@@ -393,23 +393,23 @@ Methods inherited from <a href="nitf.html#FieldHeader">FieldHeader</a>:<br>
 Methods inherited from <a href="nitf.html#FieldHeader">FieldHeader</a>:<br>
 <dl><dt><a name="FileSecurity-__contains__"><strong>__contains__</strong></a>(self, key)</dt></dl>
 
-<dl><dt><a name="FileSecurity-__getitem__"><strong>__getitem__</strong></a>(self, key)</dt><dd><tt>Provide&nbsp;container&nbsp;get</tt></dd></dl>
+<dl><dt><a name="FileSecurity-__getitem__"><strong>__getitem__</strong></a>(self, key)</dt><dd><tt>Provide container get</tt></dd></dl>
 
 <dl><dt><a name="FileSecurity-__init__"><strong>__init__</strong></a>(self, ref, field_list<font color="#909090">=None</font>)</dt></dl>
 
-<dl><dt><a name="FileSecurity-__setitem__"><strong>__setitem__</strong></a>(self, key, value)</dt><dd><tt>Provide&nbsp;the&nbsp;container&nbsp;'set'&nbsp;functionality</tt></dd></dl>
+<dl><dt><a name="FileSecurity-__setitem__"><strong>__setitem__</strong></a>(self, key, value)</dt><dd><tt>Provide the container 'set' functionality</tt></dd></dl>
 
 <dl><dt><a name="FileSecurity-__str__"><strong>__str__</strong></a>(self)</dt></dl>
 
 </td></tr></table> <p>
 <table width="100%" cellspacing=0 cellpadding=2 border=0 summary="section">
 <tr bgcolor="#ffc8d8">
-<td colspan=3 valign=bottom>&nbsp;<br>
+<td colspan=3 valign=bottom> <br>
 <font color="#000000" face="helvetica, arial"><a name="FileSegmentSource">class <strong>FileSegmentSource</strong></a>(<a href="nitf.html#SegmentSource">SegmentSource</a>)</font></td></tr>
     
-<tr bgcolor="#ffc8d8"><td rowspan=2><tt>&nbsp;&nbsp;&nbsp;</tt></td>
-<td colspan=2><tt><a href="#SegmentSource">SegmentSource</a>&nbsp;derived&nbsp;from&nbsp;an&nbsp;<a href="#IOHandle">IOHandle</a><br>&nbsp;</tt></td></tr>
-<tr><td>&nbsp;</td>
+<tr bgcolor="#ffc8d8"><td rowspan=2><tt>   </tt></td>
+<td colspan=2><tt><a href="#SegmentSource">SegmentSource</a> derived from an <a href="#IOHandle">IOHandle</a><br> </tt></td></tr>
+<tr><td> </td>
 <td width="100%">Methods defined here:<br>
 <dl><dt><a name="FileSegmentSource-__init__"><strong>__init__</strong></a>(self, handle, start<font color="#909090">=0</font>, byteSkip<font color="#909090">=0</font>)</dt></dl>
 
@@ -420,30 +420,30 @@ Methods inherited from <a href="nitf.html#SegmentSource">SegmentSource</a>:<br>
 </td></tr></table> <p>
 <table width="100%" cellspacing=0 cellpadding=2 border=0 summary="section">
 <tr bgcolor="#ffc8d8">
-<td colspan=3 valign=bottom>&nbsp;<br>
+<td colspan=3 valign=bottom> <br>
 <font color="#000000" face="helvetica, arial"><a name="GraphicSegment">class <strong>GraphicSegment</strong></a>(<a href="nitf.html#RecordSegment">RecordSegment</a>)</font></td></tr>
     
-<tr bgcolor="#ffc8d8"><td rowspan=2><tt>&nbsp;&nbsp;&nbsp;</tt></td>
-<td colspan=2><tt>#NITF&nbsp;<a href="#GraphicSegment">GraphicSegment</a>&nbsp;class<br>&nbsp;</tt></td></tr>
-<tr><td>&nbsp;</td>
+<tr bgcolor="#ffc8d8"><td rowspan=2><tt>   </tt></td>
+<td colspan=2><tt>#NITF <a href="#GraphicSegment">GraphicSegment</a> class<br> </tt></td></tr>
+<tr><td> </td>
 <td width="100%">Methods defined here:<br>
 <dl><dt><a name="GraphicSegment-__init__"><strong>__init__</strong></a>(self, ref)</dt></dl>
 
 <hr>
 Methods inherited from <a href="nitf.html#RecordSegment">RecordSegment</a>:<br>
-<dl><dt><a name="GraphicSegment-__getitem__"><strong>__getitem__</strong></a>(self, key)</dt><dd><tt>Forward&nbsp;to&nbsp;the&nbsp;SubHeader</tt></dd></dl>
+<dl><dt><a name="GraphicSegment-__getitem__"><strong>__getitem__</strong></a>(self, key)</dt><dd><tt>Forward to the SubHeader</tt></dd></dl>
 
-<dl><dt><a name="GraphicSegment-__str__"><strong>__str__</strong></a>(self)</dt><dd><tt>Forward&nbsp;to&nbsp;the&nbsp;SubHeader</tt></dd></dl>
+<dl><dt><a name="GraphicSegment-__str__"><strong>__str__</strong></a>(self)</dt><dd><tt>Forward to the SubHeader</tt></dd></dl>
 
 </td></tr></table> <p>
 <table width="100%" cellspacing=0 cellpadding=2 border=0 summary="section">
 <tr bgcolor="#ffc8d8">
-<td colspan=3 valign=bottom>&nbsp;<br>
+<td colspan=3 valign=bottom> <br>
 <font color="#000000" face="helvetica, arial"><a name="GraphicSubheader">class <strong>GraphicSubheader</strong></a>(<a href="nitf.html#Header">Header</a>)</font></td></tr>
     
-<tr bgcolor="#ffc8d8"><td rowspan=2><tt>&nbsp;&nbsp;&nbsp;</tt></td>
-<td colspan=2><tt>#NITF&nbsp;<a href="#GraphicSubheader">GraphicSubheader</a>&nbsp;class<br>&nbsp;</tt></td></tr>
-<tr><td>&nbsp;</td>
+<tr bgcolor="#ffc8d8"><td rowspan=2><tt>   </tt></td>
+<td colspan=2><tt>#NITF <a href="#GraphicSubheader">GraphicSubheader</a> class<br> </tt></td></tr>
+<tr><td> </td>
 <td width="100%"><dl><dt>Method resolution order:</dt>
 <dd><a href="nitf.html#GraphicSubheader">GraphicSubheader</a></dd>
 <dd><a href="nitf.html#Header">Header</a></dd>
@@ -463,21 +463,21 @@ Methods inherited from <a href="nitf.html#Header">Header</a>:<br>
 Methods inherited from <a href="nitf.html#FieldHeader">FieldHeader</a>:<br>
 <dl><dt><a name="GraphicSubheader-__contains__"><strong>__contains__</strong></a>(self, key)</dt></dl>
 
-<dl><dt><a name="GraphicSubheader-__getitem__"><strong>__getitem__</strong></a>(self, key)</dt><dd><tt>Provide&nbsp;container&nbsp;get</tt></dd></dl>
+<dl><dt><a name="GraphicSubheader-__getitem__"><strong>__getitem__</strong></a>(self, key)</dt><dd><tt>Provide container get</tt></dd></dl>
 
-<dl><dt><a name="GraphicSubheader-__setitem__"><strong>__setitem__</strong></a>(self, key, value)</dt><dd><tt>Provide&nbsp;the&nbsp;container&nbsp;'set'&nbsp;functionality</tt></dd></dl>
+<dl><dt><a name="GraphicSubheader-__setitem__"><strong>__setitem__</strong></a>(self, key, value)</dt><dd><tt>Provide the container 'set' functionality</tt></dd></dl>
 
 <dl><dt><a name="GraphicSubheader-__str__"><strong>__str__</strong></a>(self)</dt></dl>
 
 </td></tr></table> <p>
 <table width="100%" cellspacing=0 cellpadding=2 border=0 summary="section">
 <tr bgcolor="#ffc8d8">
-<td colspan=3 valign=bottom>&nbsp;<br>
+<td colspan=3 valign=bottom> <br>
 <font color="#000000" face="helvetica, arial"><a name="Header">class <strong>Header</strong></a>(<a href="nitf.html#FieldHeader">FieldHeader</a>)</font></td></tr>
     
-<tr bgcolor="#ffc8d8"><td rowspan=2><tt>&nbsp;&nbsp;&nbsp;</tt></td>
-<td colspan=2><tt>#base&nbsp;class&nbsp;for&nbsp;actual&nbsp;NITF&nbsp;headers<br>&nbsp;</tt></td></tr>
-<tr><td>&nbsp;</td>
+<tr bgcolor="#ffc8d8"><td rowspan=2><tt>   </tt></td>
+<td colspan=2><tt>#base class for actual NITF headers<br> </tt></td></tr>
+<tr><td> </td>
 <td width="100%">Methods defined here:<br>
 <dl><dt><a name="Header-__init__"><strong>__init__</strong></a>(self, ref, field_list<font color="#909090">=None</font>)</dt></dl>
 
@@ -487,23 +487,23 @@ Methods inherited from <a href="nitf.html#FieldHeader">FieldHeader</a>:<br>
 Methods inherited from <a href="nitf.html#FieldHeader">FieldHeader</a>:<br>
 <dl><dt><a name="Header-__contains__"><strong>__contains__</strong></a>(self, key)</dt></dl>
 
-<dl><dt><a name="Header-__getitem__"><strong>__getitem__</strong></a>(self, key)</dt><dd><tt>Provide&nbsp;container&nbsp;get</tt></dd></dl>
+<dl><dt><a name="Header-__getitem__"><strong>__getitem__</strong></a>(self, key)</dt><dd><tt>Provide container get</tt></dd></dl>
 
-<dl><dt><a name="Header-__setitem__"><strong>__setitem__</strong></a>(self, key, value)</dt><dd><tt>Provide&nbsp;the&nbsp;container&nbsp;'set'&nbsp;functionality</tt></dd></dl>
+<dl><dt><a name="Header-__setitem__"><strong>__setitem__</strong></a>(self, key, value)</dt><dd><tt>Provide the container 'set' functionality</tt></dd></dl>
 
 <dl><dt><a name="Header-__str__"><strong>__str__</strong></a>(self)</dt></dl>
 
 </td></tr></table> <p>
 <table width="100%" cellspacing=0 cellpadding=2 border=0 summary="section">
 <tr bgcolor="#ffc8d8">
-<td colspan=3 valign=bottom>&nbsp;<br>
+<td colspan=3 valign=bottom> <br>
 <font color="#000000" face="helvetica, arial"><a name="IOHandle">class <strong>IOHandle</strong></a></font></td></tr>
     
-<tr bgcolor="#ffc8d8"><td rowspan=2><tt>&nbsp;&nbsp;&nbsp;</tt></td>
-<td colspan=2><tt>The&nbsp;<a href="#IOHandle">IOHandle</a>&nbsp;class.<br>&nbsp;</tt></td></tr>
-<tr><td>&nbsp;</td>
+<tr bgcolor="#ffc8d8"><td rowspan=2><tt>   </tt></td>
+<td colspan=2><tt>The <a href="#IOHandle">IOHandle</a> class.<br> </tt></td></tr>
+<tr><td> </td>
 <td width="100%">Methods defined here:<br>
-<dl><dt><a name="IOHandle-__del__"><strong>__del__</strong></a>(self)</dt><dd><tt>#close&nbsp;the&nbsp;handle</tt></dd></dl>
+<dl><dt><a name="IOHandle-__del__"><strong>__del__</strong></a>(self)</dt><dd><tt>#close the handle</tt></dd></dl>
 
 <dl><dt><a name="IOHandle-__init__"><strong>__init__</strong></a>(self, filename, accessFlags<font color="#909090">=1</font>, createFlags<font color="#909090">=13</font>)</dt></dl>
 
@@ -542,14 +542,14 @@ Data and other attributes defined here:<br>
 </td></tr></table> <p>
 <table width="100%" cellspacing=0 cellpadding=2 border=0 summary="section">
 <tr bgcolor="#ffc8d8">
-<td colspan=3 valign=bottom>&nbsp;<br>
+<td colspan=3 valign=bottom> <br>
 <font color="#000000" face="helvetica, arial"><a name="ImageReader">class <strong>ImageReader</strong></a></font></td></tr>
     
-<tr bgcolor="#ffc8d8"><td rowspan=2><tt>&nbsp;&nbsp;&nbsp;</tt></td>
-<td colspan=2><tt>The&nbsp;<a href="#ImageReader">ImageReader</a>&nbsp;object<br>
-&nbsp;<br>
-This&nbsp;is&nbsp;created&nbsp;by&nbsp;calling&nbsp;<a href="#Reader">Reader</a>.newImageReader()<br>&nbsp;</tt></td></tr>
-<tr><td>&nbsp;</td>
+<tr bgcolor="#ffc8d8"><td rowspan=2><tt>   </tt></td>
+<td colspan=2><tt>The <a href="#ImageReader">ImageReader</a> object<br>
+ <br>
+This is created by calling <a href="#Reader">Reader</a>.newImageReader()<br> </tt></td></tr>
+<tr><td> </td>
 <td width="100%">Methods defined here:<br>
 <dl><dt><a name="ImageReader-__del__"><strong>__del__</strong></a>(self)</dt></dl>
 
@@ -560,30 +560,30 @@ This&nbsp;is&nbsp;created&nbsp;by&nbsp;calling&nbsp;<a href="#Reader">Reader</a>
 </td></tr></table> <p>
 <table width="100%" cellspacing=0 cellpadding=2 border=0 summary="section">
 <tr bgcolor="#ffc8d8">
-<td colspan=3 valign=bottom>&nbsp;<br>
+<td colspan=3 valign=bottom> <br>
 <font color="#000000" face="helvetica, arial"><a name="ImageSegment">class <strong>ImageSegment</strong></a>(<a href="nitf.html#RecordSegment">RecordSegment</a>)</font></td></tr>
     
-<tr bgcolor="#ffc8d8"><td rowspan=2><tt>&nbsp;&nbsp;&nbsp;</tt></td>
-<td colspan=2><tt>#NITF&nbsp;<a href="#ImageSegment">ImageSegment</a>&nbsp;class<br>&nbsp;</tt></td></tr>
-<tr><td>&nbsp;</td>
+<tr bgcolor="#ffc8d8"><td rowspan=2><tt>   </tt></td>
+<td colspan=2><tt>#NITF <a href="#ImageSegment">ImageSegment</a> class<br> </tt></td></tr>
+<tr><td> </td>
 <td width="100%">Methods defined here:<br>
 <dl><dt><a name="ImageSegment-__init__"><strong>__init__</strong></a>(self, ref)</dt></dl>
 
-<dl><dt><a name="ImageSegment-addBands"><strong>addBands</strong></a>(self, num<font color="#909090">=1</font>)</dt><dd><tt>adds&nbsp;the&nbsp;specified&nbsp;number&nbsp;of&nbsp;bands&nbsp;to&nbsp;the&nbsp;image</tt></dd></dl>
+<dl><dt><a name="ImageSegment-addBands"><strong>addBands</strong></a>(self, num<font color="#909090">=1</font>)</dt><dd><tt>adds the specified number of bands to the image</tt></dd></dl>
 
 <hr>
 Methods inherited from <a href="nitf.html#RecordSegment">RecordSegment</a>:<br>
-<dl><dt><a name="ImageSegment-__getitem__"><strong>__getitem__</strong></a>(self, key)</dt><dd><tt>Forward&nbsp;to&nbsp;the&nbsp;SubHeader</tt></dd></dl>
+<dl><dt><a name="ImageSegment-__getitem__"><strong>__getitem__</strong></a>(self, key)</dt><dd><tt>Forward to the SubHeader</tt></dd></dl>
 
-<dl><dt><a name="ImageSegment-__str__"><strong>__str__</strong></a>(self)</dt><dd><tt>Forward&nbsp;to&nbsp;the&nbsp;SubHeader</tt></dd></dl>
+<dl><dt><a name="ImageSegment-__str__"><strong>__str__</strong></a>(self)</dt><dd><tt>Forward to the SubHeader</tt></dd></dl>
 
 </td></tr></table> <p>
 <table width="100%" cellspacing=0 cellpadding=2 border=0 summary="section">
 <tr bgcolor="#ffc8d8">
-<td colspan=3 valign=bottom>&nbsp;<br>
+<td colspan=3 valign=bottom> <br>
 <font color="#000000" face="helvetica, arial"><a name="ImageSource">class <strong>ImageSource</strong></a></font></td></tr>
     
-<tr><td bgcolor="#ffc8d8"><tt>&nbsp;&nbsp;&nbsp;</tt></td><td>&nbsp;</td>
+<tr><td bgcolor="#ffc8d8"><tt>   </tt></td><td> </td>
 <td width="100%">Methods defined here:<br>
 <dl><dt><a name="ImageSource-__call__"><strong>__call__</strong></a>(self)</dt></dl>
 
@@ -600,12 +600,12 @@ Methods inherited from <a href="nitf.html#RecordSegment">RecordSegment</a>:<br>
 </td></tr></table> <p>
 <table width="100%" cellspacing=0 cellpadding=2 border=0 summary="section">
 <tr bgcolor="#ffc8d8">
-<td colspan=3 valign=bottom>&nbsp;<br>
+<td colspan=3 valign=bottom> <br>
 <font color="#000000" face="helvetica, arial"><a name="ImageSubheader">class <strong>ImageSubheader</strong></a>(<a href="nitf.html#Header">Header</a>)</font></td></tr>
     
-<tr bgcolor="#ffc8d8"><td rowspan=2><tt>&nbsp;&nbsp;&nbsp;</tt></td>
-<td colspan=2><tt>#NITF&nbsp;<a href="#ImageSubheader">ImageSubheader</a>&nbsp;class<br>&nbsp;</tt></td></tr>
-<tr><td>&nbsp;</td>
+<tr bgcolor="#ffc8d8"><td rowspan=2><tt>   </tt></td>
+<td colspan=2><tt>#NITF <a href="#ImageSubheader">ImageSubheader</a> class<br> </tt></td></tr>
+<tr><td> </td>
 <td width="100%"><dl><dt>Method resolution order:</dt>
 <dd><a href="nitf.html#ImageSubheader">ImageSubheader</a></dd>
 <dd><a href="nitf.html#Header">Header</a></dd>
@@ -625,27 +625,27 @@ Methods defined here:<br>
 
 <dl><dt><a name="ImageSubheader-getXHD"><strong>getXHD</strong></a>(self)</dt></dl>
 
-<dl><dt><a name="ImageSubheader-insertComment"><strong>insertComment</strong></a>(self, comment, index<font color="#909090">=-1</font>)</dt><dd><tt>Inserts&nbsp;a&nbsp;comment.&nbsp;By&nbsp;default,&nbsp;adds&nbsp;it&nbsp;to&nbsp;the&nbsp;end</tt></dd></dl>
+<dl><dt><a name="ImageSubheader-insertComment"><strong>insertComment</strong></a>(self, comment, index<font color="#909090">=-1</font>)</dt><dd><tt>Inserts a comment. By default, adds it to the end</tt></dd></dl>
 
-<dl><dt><a name="ImageSubheader-removeComment"><strong>removeComment</strong></a>(self, index)</dt><dd><tt>Removes&nbsp;the&nbsp;comment&nbsp;at&nbsp;the&nbsp;specified&nbsp;index.&nbsp;If&nbsp;index&nbsp;is&nbsp;out&nbsp;of&nbsp;bounds,&nbsp;nothing&nbsp;is&nbsp;done</tt></dd></dl>
+<dl><dt><a name="ImageSubheader-removeComment"><strong>removeComment</strong></a>(self, index)</dt><dd><tt>Removes the comment at the specified index. If index is out of bounds, nothing is done</tt></dd></dl>
 
 <hr>
 Methods inherited from <a href="nitf.html#FieldHeader">FieldHeader</a>:<br>
 <dl><dt><a name="ImageSubheader-__contains__"><strong>__contains__</strong></a>(self, key)</dt></dl>
 
-<dl><dt><a name="ImageSubheader-__getitem__"><strong>__getitem__</strong></a>(self, key)</dt><dd><tt>Provide&nbsp;container&nbsp;get</tt></dd></dl>
+<dl><dt><a name="ImageSubheader-__getitem__"><strong>__getitem__</strong></a>(self, key)</dt><dd><tt>Provide container get</tt></dd></dl>
 
-<dl><dt><a name="ImageSubheader-__setitem__"><strong>__setitem__</strong></a>(self, key, value)</dt><dd><tt>Provide&nbsp;the&nbsp;container&nbsp;'set'&nbsp;functionality</tt></dd></dl>
+<dl><dt><a name="ImageSubheader-__setitem__"><strong>__setitem__</strong></a>(self, key, value)</dt><dd><tt>Provide the container 'set' functionality</tt></dd></dl>
 
 <dl><dt><a name="ImageSubheader-__str__"><strong>__str__</strong></a>(self)</dt></dl>
 
 </td></tr></table> <p>
 <table width="100%" cellspacing=0 cellpadding=2 border=0 summary="section">
 <tr bgcolor="#ffc8d8">
-<td colspan=3 valign=bottom>&nbsp;<br>
+<td colspan=3 valign=bottom> <br>
 <font color="#000000" face="helvetica, arial"><a name="ImageWriter">class <strong>ImageWriter</strong></a></font></td></tr>
     
-<tr><td bgcolor="#ffc8d8"><tt>&nbsp;&nbsp;&nbsp;</tt></td><td>&nbsp;</td>
+<tr><td bgcolor="#ffc8d8"><tt>   </tt></td><td> </td>
 <td width="100%">Methods defined here:<br>
 <dl><dt><a name="ImageWriter-__del__"><strong>__del__</strong></a>(self)</dt></dl>
 
@@ -656,30 +656,30 @@ Methods inherited from <a href="nitf.html#FieldHeader">FieldHeader</a>:<br>
 </td></tr></table> <p>
 <table width="100%" cellspacing=0 cellpadding=2 border=0 summary="section">
 <tr bgcolor="#ffc8d8">
-<td colspan=3 valign=bottom>&nbsp;<br>
+<td colspan=3 valign=bottom> <br>
 <font color="#000000" face="helvetica, arial"><a name="LabelSegment">class <strong>LabelSegment</strong></a>(<a href="nitf.html#RecordSegment">RecordSegment</a>)</font></td></tr>
     
-<tr bgcolor="#ffc8d8"><td rowspan=2><tt>&nbsp;&nbsp;&nbsp;</tt></td>
-<td colspan=2><tt>#NITF&nbsp;<a href="#LabelSegment">LabelSegment</a>&nbsp;class<br>&nbsp;</tt></td></tr>
-<tr><td>&nbsp;</td>
+<tr bgcolor="#ffc8d8"><td rowspan=2><tt>   </tt></td>
+<td colspan=2><tt>#NITF <a href="#LabelSegment">LabelSegment</a> class<br> </tt></td></tr>
+<tr><td> </td>
 <td width="100%">Methods defined here:<br>
 <dl><dt><a name="LabelSegment-__init__"><strong>__init__</strong></a>(self, ref)</dt></dl>
 
 <hr>
 Methods inherited from <a href="nitf.html#RecordSegment">RecordSegment</a>:<br>
-<dl><dt><a name="LabelSegment-__getitem__"><strong>__getitem__</strong></a>(self, key)</dt><dd><tt>Forward&nbsp;to&nbsp;the&nbsp;SubHeader</tt></dd></dl>
+<dl><dt><a name="LabelSegment-__getitem__"><strong>__getitem__</strong></a>(self, key)</dt><dd><tt>Forward to the SubHeader</tt></dd></dl>
 
-<dl><dt><a name="LabelSegment-__str__"><strong>__str__</strong></a>(self)</dt><dd><tt>Forward&nbsp;to&nbsp;the&nbsp;SubHeader</tt></dd></dl>
+<dl><dt><a name="LabelSegment-__str__"><strong>__str__</strong></a>(self)</dt><dd><tt>Forward to the SubHeader</tt></dd></dl>
 
 </td></tr></table> <p>
 <table width="100%" cellspacing=0 cellpadding=2 border=0 summary="section">
 <tr bgcolor="#ffc8d8">
-<td colspan=3 valign=bottom>&nbsp;<br>
+<td colspan=3 valign=bottom> <br>
 <font color="#000000" face="helvetica, arial"><a name="LabelSubheader">class <strong>LabelSubheader</strong></a>(<a href="nitf.html#Header">Header</a>)</font></td></tr>
     
-<tr bgcolor="#ffc8d8"><td rowspan=2><tt>&nbsp;&nbsp;&nbsp;</tt></td>
-<td colspan=2><tt>#NITF&nbsp;<a href="#LabelSubheader">LabelSubheader</a>&nbsp;class<br>&nbsp;</tt></td></tr>
-<tr><td>&nbsp;</td>
+<tr bgcolor="#ffc8d8"><td rowspan=2><tt>   </tt></td>
+<td colspan=2><tt>#NITF <a href="#LabelSubheader">LabelSubheader</a> class<br> </tt></td></tr>
+<tr><td> </td>
 <td width="100%"><dl><dt>Method resolution order:</dt>
 <dd><a href="nitf.html#LabelSubheader">LabelSubheader</a></dd>
 <dd><a href="nitf.html#Header">Header</a></dd>
@@ -695,23 +695,23 @@ Methods inherited from <a href="nitf.html#Header">Header</a>:<br>
 Methods inherited from <a href="nitf.html#FieldHeader">FieldHeader</a>:<br>
 <dl><dt><a name="LabelSubheader-__contains__"><strong>__contains__</strong></a>(self, key)</dt></dl>
 
-<dl><dt><a name="LabelSubheader-__getitem__"><strong>__getitem__</strong></a>(self, key)</dt><dd><tt>Provide&nbsp;container&nbsp;get</tt></dd></dl>
+<dl><dt><a name="LabelSubheader-__getitem__"><strong>__getitem__</strong></a>(self, key)</dt><dd><tt>Provide container get</tt></dd></dl>
 
-<dl><dt><a name="LabelSubheader-__setitem__"><strong>__setitem__</strong></a>(self, key, value)</dt><dd><tt>Provide&nbsp;the&nbsp;container&nbsp;'set'&nbsp;functionality</tt></dd></dl>
+<dl><dt><a name="LabelSubheader-__setitem__"><strong>__setitem__</strong></a>(self, key, value)</dt><dd><tt>Provide the container 'set' functionality</tt></dd></dl>
 
 <dl><dt><a name="LabelSubheader-__str__"><strong>__str__</strong></a>(self)</dt></dl>
 
 </td></tr></table> <p>
 <table width="100%" cellspacing=0 cellpadding=2 border=0 summary="section">
 <tr bgcolor="#ffc8d8">
-<td colspan=3 valign=bottom>&nbsp;<br>
+<td colspan=3 valign=bottom> <br>
 <font color="#000000" face="helvetica, arial"><a name="MaxDownSampler">class <strong>MaxDownSampler</strong></a>(<a href="nitf.html#DownSampler">DownSampler</a>)</font></td></tr>
     
-<tr bgcolor="#ffc8d8"><td rowspan=2><tt>&nbsp;&nbsp;&nbsp;</tt></td>
-<td colspan=2><tt>Max&nbsp;<a href="#DownSampler">DownSampler</a>&nbsp;class<br>&nbsp;</tt></td></tr>
-<tr><td>&nbsp;</td>
+<tr bgcolor="#ffc8d8"><td rowspan=2><tt>   </tt></td>
+<td colspan=2><tt>Max <a href="#DownSampler">DownSampler</a> class<br> </tt></td></tr>
+<tr><td> </td>
 <td width="100%">Methods defined here:<br>
-<dl><dt><a name="MaxDownSampler-__init__"><strong>__init__</strong></a>(self, rowSkip<font color="#909090">=1</font>, colSkip<font color="#909090">=1</font>)</dt><dd><tt>Default&nbsp;row&nbsp;and&nbsp;column&nbsp;skips&nbsp;are&nbsp;1,&nbsp;meaning&nbsp;no&nbsp;downsampling</tt></dd></dl>
+<dl><dt><a name="MaxDownSampler-__init__"><strong>__init__</strong></a>(self, rowSkip<font color="#909090">=1</font>, colSkip<font color="#909090">=1</font>)</dt><dd><tt>Default row and column skips are 1, meaning no downsampling</tt></dd></dl>
 
 <hr>
 Methods inherited from <a href="nitf.html#DownSampler">DownSampler</a>:<br>
@@ -720,12 +720,12 @@ Methods inherited from <a href="nitf.html#DownSampler">DownSampler</a>:<br>
 </td></tr></table> <p>
 <table width="100%" cellspacing=0 cellpadding=2 border=0 summary="section">
 <tr bgcolor="#ffc8d8">
-<td colspan=3 valign=bottom>&nbsp;<br>
+<td colspan=3 valign=bottom> <br>
 <font color="#000000" face="helvetica, arial"><a name="MemoryBandSource">class <strong>MemoryBandSource</strong></a>(<a href="nitf.html#BandSource">BandSource</a>)</font></td></tr>
     
-<tr bgcolor="#ffc8d8"><td rowspan=2><tt>&nbsp;&nbsp;&nbsp;</tt></td>
-<td colspan=2><tt><a href="#BandSource">BandSource</a>&nbsp;derived&nbsp;from&nbsp;memory<br>&nbsp;</tt></td></tr>
-<tr><td>&nbsp;</td>
+<tr bgcolor="#ffc8d8"><td rowspan=2><tt>   </tt></td>
+<td colspan=2><tt><a href="#BandSource">BandSource</a> derived from memory<br> </tt></td></tr>
+<tr><td> </td>
 <td width="100%"><dl><dt>Method resolution order:</dt>
 <dd><a href="nitf.html#MemoryBandSource">MemoryBandSource</a></dd>
 <dd><a href="nitf.html#BandSource">BandSource</a></dd>
@@ -746,12 +746,12 @@ Methods inherited from <a href="nitf.html#DataSource">DataSource</a>:<br>
 </td></tr></table> <p>
 <table width="100%" cellspacing=0 cellpadding=2 border=0 summary="section">
 <tr bgcolor="#ffc8d8">
-<td colspan=3 valign=bottom>&nbsp;<br>
+<td colspan=3 valign=bottom> <br>
 <font color="#000000" face="helvetica, arial"><a name="MemorySegmentSource">class <strong>MemorySegmentSource</strong></a>(<a href="nitf.html#SegmentSource">SegmentSource</a>)</font></td></tr>
     
-<tr bgcolor="#ffc8d8"><td rowspan=2><tt>&nbsp;&nbsp;&nbsp;</tt></td>
-<td colspan=2><tt><a href="#SegmentSource">SegmentSource</a>&nbsp;derived&nbsp;from&nbsp;memory<br>&nbsp;</tt></td></tr>
-<tr><td>&nbsp;</td>
+<tr bgcolor="#ffc8d8"><td rowspan=2><tt>   </tt></td>
+<td colspan=2><tt><a href="#SegmentSource">SegmentSource</a> derived from memory<br> </tt></td></tr>
+<tr><td> </td>
 <td width="100%">Methods defined here:<br>
 <dl><dt><a name="MemorySegmentSource-__init__"><strong>__init__</strong></a>(self, data, size<font color="#909090">=-1</font>, start<font color="#909090">=0</font>, byteSkip<font color="#909090">=0</font>)</dt></dl>
 
@@ -762,14 +762,14 @@ Methods inherited from <a href="nitf.html#SegmentSource">SegmentSource</a>:<br>
 </td></tr></table> <p>
 <table width="100%" cellspacing=0 cellpadding=2 border=0 summary="section">
 <tr bgcolor="#ffc8d8">
-<td colspan=3 valign=bottom>&nbsp;<br>
+<td colspan=3 valign=bottom> <br>
 <font color="#000000" face="helvetica, arial"><a name="PixelSkipDownSampler">class <strong>PixelSkipDownSampler</strong></a>(<a href="nitf.html#DownSampler">DownSampler</a>)</font></td></tr>
     
-<tr bgcolor="#ffc8d8"><td rowspan=2><tt>&nbsp;&nbsp;&nbsp;</tt></td>
-<td colspan=2><tt>PixelSkip&nbsp;<a href="#DownSampler">DownSampler</a>&nbsp;class<br>&nbsp;</tt></td></tr>
-<tr><td>&nbsp;</td>
+<tr bgcolor="#ffc8d8"><td rowspan=2><tt>   </tt></td>
+<td colspan=2><tt>PixelSkip <a href="#DownSampler">DownSampler</a> class<br> </tt></td></tr>
+<tr><td> </td>
 <td width="100%">Methods defined here:<br>
-<dl><dt><a name="PixelSkipDownSampler-__init__"><strong>__init__</strong></a>(self, rowSkip<font color="#909090">=1</font>, colSkip<font color="#909090">=1</font>)</dt><dd><tt>Default&nbsp;row&nbsp;and&nbsp;column&nbsp;skips&nbsp;are&nbsp;1,&nbsp;meaning&nbsp;no&nbsp;downsampling</tt></dd></dl>
+<dl><dt><a name="PixelSkipDownSampler-__init__"><strong>__init__</strong></a>(self, rowSkip<font color="#909090">=1</font>, colSkip<font color="#909090">=1</font>)</dt><dd><tt>Default row and column skips are 1, meaning no downsampling</tt></dd></dl>
 
 <hr>
 Methods inherited from <a href="nitf.html#DownSampler">DownSampler</a>:<br>
@@ -778,10 +778,10 @@ Methods inherited from <a href="nitf.html#DownSampler">DownSampler</a>:<br>
 </td></tr></table> <p>
 <table width="100%" cellspacing=0 cellpadding=2 border=0 summary="section">
 <tr bgcolor="#ffc8d8">
-<td colspan=3 valign=bottom>&nbsp;<br>
+<td colspan=3 valign=bottom> <br>
 <font color="#000000" face="helvetica, arial"><a name="PluginRegistry">class <strong>PluginRegistry</strong></a></font></td></tr>
     
-<tr><td bgcolor="#ffc8d8"><tt>&nbsp;&nbsp;&nbsp;</tt></td><td>&nbsp;</td>
+<tr><td bgcolor="#ffc8d8"><tt>   </tt></td><td> </td>
 <td width="100%">Methods defined here:<br>
 <dl><dt><a name="PluginRegistry-__init__"><strong>__init__</strong></a>(self)</dt></dl>
 
@@ -791,35 +791,35 @@ Methods inherited from <a href="nitf.html#DownSampler">DownSampler</a>:<br>
 Static methods defined here:<br>
 <dl><dt><a name="PluginRegistry-instance"><strong>instance</strong></a>()</dt></dl>
 
-<dl><dt><a name="PluginRegistry-loadDir"><strong>loadDir</strong></a>(dirname)</dt><dd><tt>Loads&nbsp;any&nbsp;plugins&nbsp;in&nbsp;the&nbsp;given&nbsp;directory</tt></dd></dl>
+<dl><dt><a name="PluginRegistry-loadDir"><strong>loadDir</strong></a>(dirname)</dt><dd><tt>Loads any plugins in the given directory</tt></dd></dl>
 
 </td></tr></table> <p>
 <table width="100%" cellspacing=0 cellpadding=2 border=0 summary="section">
 <tr bgcolor="#ffc8d8">
-<td colspan=3 valign=bottom>&nbsp;<br>
+<td colspan=3 valign=bottom> <br>
 <font color="#000000" face="helvetica, arial"><a name="RESegment">class <strong>RESegment</strong></a>(<a href="nitf.html#RecordSegment">RecordSegment</a>)</font></td></tr>
     
-<tr bgcolor="#ffc8d8"><td rowspan=2><tt>&nbsp;&nbsp;&nbsp;</tt></td>
-<td colspan=2><tt>#NITF&nbsp;<a href="#RESegment">RESegment</a>&nbsp;class<br>&nbsp;</tt></td></tr>
-<tr><td>&nbsp;</td>
+<tr bgcolor="#ffc8d8"><td rowspan=2><tt>   </tt></td>
+<td colspan=2><tt>#NITF <a href="#RESegment">RESegment</a> class<br> </tt></td></tr>
+<tr><td> </td>
 <td width="100%">Methods defined here:<br>
 <dl><dt><a name="RESegment-__init__"><strong>__init__</strong></a>(self, ref)</dt></dl>
 
 <hr>
 Methods inherited from <a href="nitf.html#RecordSegment">RecordSegment</a>:<br>
-<dl><dt><a name="RESegment-__getitem__"><strong>__getitem__</strong></a>(self, key)</dt><dd><tt>Forward&nbsp;to&nbsp;the&nbsp;SubHeader</tt></dd></dl>
+<dl><dt><a name="RESegment-__getitem__"><strong>__getitem__</strong></a>(self, key)</dt><dd><tt>Forward to the SubHeader</tt></dd></dl>
 
-<dl><dt><a name="RESegment-__str__"><strong>__str__</strong></a>(self)</dt><dd><tt>Forward&nbsp;to&nbsp;the&nbsp;SubHeader</tt></dd></dl>
+<dl><dt><a name="RESegment-__str__"><strong>__str__</strong></a>(self)</dt><dd><tt>Forward to the SubHeader</tt></dd></dl>
 
 </td></tr></table> <p>
 <table width="100%" cellspacing=0 cellpadding=2 border=0 summary="section">
 <tr bgcolor="#ffc8d8">
-<td colspan=3 valign=bottom>&nbsp;<br>
+<td colspan=3 valign=bottom> <br>
 <font color="#000000" face="helvetica, arial"><a name="RESubheader">class <strong>RESubheader</strong></a>(<a href="nitf.html#Header">Header</a>)</font></td></tr>
     
-<tr bgcolor="#ffc8d8"><td rowspan=2><tt>&nbsp;&nbsp;&nbsp;</tt></td>
-<td colspan=2><tt>#NITF&nbsp;<a href="#RESubheader">RESubheader</a>&nbsp;class<br>&nbsp;</tt></td></tr>
-<tr><td>&nbsp;</td>
+<tr bgcolor="#ffc8d8"><td rowspan=2><tt>   </tt></td>
+<td colspan=2><tt>#NITF <a href="#RESubheader">RESubheader</a> class<br> </tt></td></tr>
+<tr><td> </td>
 <td width="100%"><dl><dt>Method resolution order:</dt>
 <dd><a href="nitf.html#RESubheader">RESubheader</a></dd>
 <dd><a href="nitf.html#Header">Header</a></dd>
@@ -835,23 +835,23 @@ Methods inherited from <a href="nitf.html#Header">Header</a>:<br>
 Methods inherited from <a href="nitf.html#FieldHeader">FieldHeader</a>:<br>
 <dl><dt><a name="RESubheader-__contains__"><strong>__contains__</strong></a>(self, key)</dt></dl>
 
-<dl><dt><a name="RESubheader-__getitem__"><strong>__getitem__</strong></a>(self, key)</dt><dd><tt>Provide&nbsp;container&nbsp;get</tt></dd></dl>
+<dl><dt><a name="RESubheader-__getitem__"><strong>__getitem__</strong></a>(self, key)</dt><dd><tt>Provide container get</tt></dd></dl>
 
-<dl><dt><a name="RESubheader-__setitem__"><strong>__setitem__</strong></a>(self, key, value)</dt><dd><tt>Provide&nbsp;the&nbsp;container&nbsp;'set'&nbsp;functionality</tt></dd></dl>
+<dl><dt><a name="RESubheader-__setitem__"><strong>__setitem__</strong></a>(self, key, value)</dt><dd><tt>Provide the container 'set' functionality</tt></dd></dl>
 
 <dl><dt><a name="RESubheader-__str__"><strong>__str__</strong></a>(self)</dt></dl>
 
 </td></tr></table> <p>
 <table width="100%" cellspacing=0 cellpadding=2 border=0 summary="section">
 <tr bgcolor="#ffc8d8">
-<td colspan=3 valign=bottom>&nbsp;<br>
+<td colspan=3 valign=bottom> <br>
 <font color="#000000" face="helvetica, arial"><a name="Reader">class <strong>Reader</strong></a></font></td></tr>
     
-<tr bgcolor="#ffc8d8"><td rowspan=2><tt>&nbsp;&nbsp;&nbsp;</tt></td>
-<td colspan=2><tt>The&nbsp;<a href="#Reader">Reader</a>&nbsp;class.<br>
-&nbsp;<br>
-Construct&nbsp;a&nbsp;<a href="#Reader">Reader</a>&nbsp;if&nbsp;you&nbsp;need&nbsp;to&nbsp;read&nbsp;a&nbsp;NITF<br>&nbsp;</tt></td></tr>
-<tr><td>&nbsp;</td>
+<tr bgcolor="#ffc8d8"><td rowspan=2><tt>   </tt></td>
+<td colspan=2><tt>The <a href="#Reader">Reader</a> class.<br>
+ <br>
+Construct a <a href="#Reader">Reader</a> if you need to read a NITF<br> </tt></td></tr>
+<tr><td> </td>
 <td width="100%">Methods defined here:<br>
 <dl><dt><a name="Reader-__del__"><strong>__del__</strong></a>(self)</dt></dl>
 
@@ -870,15 +870,15 @@ Static methods defined here:<br>
 </td></tr></table> <p>
 <table width="100%" cellspacing=0 cellpadding=2 border=0 summary="section">
 <tr bgcolor="#ffc8d8">
-<td colspan=3 valign=bottom>&nbsp;<br>
+<td colspan=3 valign=bottom> <br>
 <font color="#000000" face="helvetica, arial"><a name="Record">class <strong>Record</strong></a></font></td></tr>
     
-<tr bgcolor="#ffc8d8"><td rowspan=2><tt>&nbsp;&nbsp;&nbsp;</tt></td>
-<td colspan=2><tt>The&nbsp;<a href="#Record">Record</a>&nbsp;class.<br>
-&nbsp;<br>
-The&nbsp;NITF&nbsp;<a href="#Record">Record</a>&nbsp;is&nbsp;the&nbsp;top-level&nbsp;container&nbsp;of&nbsp;the&nbsp;NITF&nbsp;contents.<br>
-This&nbsp;object&nbsp;contains&nbsp;all&nbsp;of&nbsp;the&nbsp;sub-components&nbsp;of&nbsp;the&nbsp;NITF.<br>&nbsp;</tt></td></tr>
-<tr><td>&nbsp;</td>
+<tr bgcolor="#ffc8d8"><td rowspan=2><tt>   </tt></td>
+<td colspan=2><tt>The <a href="#Record">Record</a> class.<br>
+ <br>
+The NITF <a href="#Record">Record</a> is the top-level container of the NITF contents.<br>
+This object contains all of the sub-components of the NITF.<br> </tt></td></tr>
+<tr><td> </td>
 <td width="100%">Methods defined here:<br>
 <dl><dt><a name="Record-__del__"><strong>__del__</strong></a>(self)</dt></dl>
 
@@ -896,36 +896,36 @@ This&nbsp;object&nbsp;contains&nbsp;all&nbsp;of&nbsp;the&nbsp;sub-components&nbs
 
 <dl><dt><a name="Record-getTexts"><strong>getTexts</strong></a>(self)</dt></dl>
 
-<dl><dt><a name="Record-newGraphicSegment"><strong>newGraphicSegment</strong></a>(self)</dt><dd><tt>Creates&nbsp;a&nbsp;new&nbsp;graphic&nbsp;segment,&nbsp;and&nbsp;updates&nbsp;the&nbsp;numGraphics&nbsp;value</tt></dd></dl>
+<dl><dt><a name="Record-newGraphicSegment"><strong>newGraphicSegment</strong></a>(self)</dt><dd><tt>Creates a new graphic segment, and updates the numGraphics value</tt></dd></dl>
 
-<dl><dt><a name="Record-newImageSegment"><strong>newImageSegment</strong></a>(self)</dt><dd><tt>Creates&nbsp;a&nbsp;new&nbsp;image&nbsp;segment,&nbsp;and&nbsp;updates&nbsp;the&nbsp;numImages&nbsp;value</tt></dd></dl>
+<dl><dt><a name="Record-newImageSegment"><strong>newImageSegment</strong></a>(self)</dt><dd><tt>Creates a new image segment, and updates the numImages value</tt></dd></dl>
 
 </td></tr></table> <p>
 <table width="100%" cellspacing=0 cellpadding=2 border=0 summary="section">
 <tr bgcolor="#ffc8d8">
-<td colspan=3 valign=bottom>&nbsp;<br>
+<td colspan=3 valign=bottom> <br>
 <font color="#000000" face="helvetica, arial"><a name="RecordSegment">class <strong>RecordSegment</strong></a></font></td></tr>
     
-<tr bgcolor="#ffc8d8"><td rowspan=2><tt>&nbsp;&nbsp;&nbsp;</tt></td>
-<td colspan=2><tt>Abstract&nbsp;class&nbsp;for&nbsp;Segments<br>
-Not&nbsp;intended&nbsp;to&nbsp;be&nbsp;instantiated&nbsp;itself<br>&nbsp;</tt></td></tr>
-<tr><td>&nbsp;</td>
+<tr bgcolor="#ffc8d8"><td rowspan=2><tt>   </tt></td>
+<td colspan=2><tt>Abstract class for Segments<br>
+Not intended to be instantiated itself<br> </tt></td></tr>
+<tr><td> </td>
 <td width="100%">Methods defined here:<br>
-<dl><dt><a name="RecordSegment-__getitem__"><strong>__getitem__</strong></a>(self, key)</dt><dd><tt>Forward&nbsp;to&nbsp;the&nbsp;SubHeader</tt></dd></dl>
+<dl><dt><a name="RecordSegment-__getitem__"><strong>__getitem__</strong></a>(self, key)</dt><dd><tt>Forward to the SubHeader</tt></dd></dl>
 
 <dl><dt><a name="RecordSegment-__init__"><strong>__init__</strong></a>(self, ref)</dt></dl>
 
-<dl><dt><a name="RecordSegment-__str__"><strong>__str__</strong></a>(self)</dt><dd><tt>Forward&nbsp;to&nbsp;the&nbsp;SubHeader</tt></dd></dl>
+<dl><dt><a name="RecordSegment-__str__"><strong>__str__</strong></a>(self)</dt><dd><tt>Forward to the SubHeader</tt></dd></dl>
 
 </td></tr></table> <p>
 <table width="100%" cellspacing=0 cellpadding=2 border=0 summary="section">
 <tr bgcolor="#ffc8d8">
-<td colspan=3 valign=bottom>&nbsp;<br>
+<td colspan=3 valign=bottom> <br>
 <font color="#000000" face="helvetica, arial"><a name="SegmentReader">class <strong>SegmentReader</strong></a></font></td></tr>
     
-<tr bgcolor="#ffc8d8"><td rowspan=2><tt>&nbsp;&nbsp;&nbsp;</tt></td>
-<td colspan=2><tt>The&nbsp;<a href="#SegmentReader">SegmentReader</a>&nbsp;object<br>&nbsp;</tt></td></tr>
-<tr><td>&nbsp;</td>
+<tr bgcolor="#ffc8d8"><td rowspan=2><tt>   </tt></td>
+<td colspan=2><tt>The <a href="#SegmentReader">SegmentReader</a> object<br> </tt></td></tr>
+<tr><td> </td>
 <td width="100%">Methods defined here:<br>
 <dl><dt><a name="SegmentReader-__del__"><strong>__del__</strong></a>(self)</dt></dl>
 
@@ -940,12 +940,12 @@ Not&nbsp;intended&nbsp;to&nbsp;be&nbsp;instantiated&nbsp;itself<br>&nbsp;</tt></
 </td></tr></table> <p>
 <table width="100%" cellspacing=0 cellpadding=2 border=0 summary="section">
 <tr bgcolor="#ffc8d8">
-<td colspan=3 valign=bottom>&nbsp;<br>
+<td colspan=3 valign=bottom> <br>
 <font color="#000000" face="helvetica, arial"><a name="SegmentSource">class <strong>SegmentSource</strong></a></font></td></tr>
     
-<tr bgcolor="#ffc8d8"><td rowspan=2><tt>&nbsp;&nbsp;&nbsp;</tt></td>
-<td colspan=2><tt>Base&nbsp;<a href="#SegmentSource">SegmentSource</a>&nbsp;class<br>&nbsp;</tt></td></tr>
-<tr><td>&nbsp;</td>
+<tr bgcolor="#ffc8d8"><td rowspan=2><tt>   </tt></td>
+<td colspan=2><tt>Base <a href="#SegmentSource">SegmentSource</a> class<br> </tt></td></tr>
+<tr><td> </td>
 <td width="100%">Methods defined here:<br>
 <dl><dt><a name="SegmentSource-__del__"><strong>__del__</strong></a>(self)</dt></dl>
 
@@ -954,10 +954,10 @@ Not&nbsp;intended&nbsp;to&nbsp;be&nbsp;instantiated&nbsp;itself<br>&nbsp;</tt></
 </td></tr></table> <p>
 <table width="100%" cellspacing=0 cellpadding=2 border=0 summary="section">
 <tr bgcolor="#ffc8d8">
-<td colspan=3 valign=bottom>&nbsp;<br>
+<td colspan=3 valign=bottom> <br>
 <font color="#000000" face="helvetica, arial"><a name="SegmentWriter">class <strong>SegmentWriter</strong></a></font></td></tr>
     
-<tr><td bgcolor="#ffc8d8"><tt>&nbsp;&nbsp;&nbsp;</tt></td><td>&nbsp;</td>
+<tr><td bgcolor="#ffc8d8"><tt>   </tt></td><td> </td>
 <td width="100%">Methods defined here:<br>
 <dl><dt><a name="SegmentWriter-__del__"><strong>__del__</strong></a>(self)</dt></dl>
 
@@ -968,14 +968,14 @@ Not&nbsp;intended&nbsp;to&nbsp;be&nbsp;instantiated&nbsp;itself<br>&nbsp;</tt></
 </td></tr></table> <p>
 <table width="100%" cellspacing=0 cellpadding=2 border=0 summary="section">
 <tr bgcolor="#ffc8d8">
-<td colspan=3 valign=bottom>&nbsp;<br>
+<td colspan=3 valign=bottom> <br>
 <font color="#000000" face="helvetica, arial"><a name="SubWindow">class <strong>SubWindow</strong></a></font></td></tr>
     
-<tr bgcolor="#ffc8d8"><td rowspan=2><tt>&nbsp;&nbsp;&nbsp;</tt></td>
-<td colspan=2><tt>The&nbsp;<a href="#SubWindow">SubWindow</a>&nbsp;class<br>
-&nbsp;<br>
-This&nbsp;is&nbsp;used&nbsp;to&nbsp;specify&nbsp;a&nbsp;subwindow&nbsp;into&nbsp;the&nbsp;image<br>&nbsp;</tt></td></tr>
-<tr><td>&nbsp;</td>
+<tr bgcolor="#ffc8d8"><td rowspan=2><tt>   </tt></td>
+<td colspan=2><tt>The <a href="#SubWindow">SubWindow</a> class<br>
+ <br>
+This is used to specify a subwindow into the image<br> </tt></td></tr>
+<tr><td> </td>
 <td width="100%">Methods defined here:<br>
 <dl><dt><a name="SubWindow-__init__"><strong>__init__</strong></a>(self, image_subheader<font color="#909090">=None</font>)</dt></dl>
 
@@ -984,19 +984,19 @@ This&nbsp;is&nbsp;used&nbsp;to&nbsp;specify&nbsp;a&nbsp;subwindow&nbsp;into&nbsp
 </td></tr></table> <p>
 <table width="100%" cellspacing=0 cellpadding=2 border=0 summary="section">
 <tr bgcolor="#ffc8d8">
-<td colspan=3 valign=bottom>&nbsp;<br>
+<td colspan=3 valign=bottom> <br>
 <font color="#000000" face="helvetica, arial"><a name="TRE">class <strong>TRE</strong></a></font></td></tr>
     
-<tr bgcolor="#ffc8d8"><td rowspan=2><tt>&nbsp;&nbsp;&nbsp;</tt></td>
-<td colspan=2><tt>Tagged&nbsp;<a href="#Record">Record</a>&nbsp;Extension<br>&nbsp;</tt></td></tr>
-<tr><td>&nbsp;</td>
+<tr bgcolor="#ffc8d8"><td rowspan=2><tt>   </tt></td>
+<td colspan=2><tt>Tagged <a href="#Record">Record</a> Extension<br> </tt></td></tr>
+<tr><td> </td>
 <td width="100%">Methods defined here:<br>
 <dl><dt><a name="TRE-__contains__"><strong>__contains__</strong></a>(self, field)</dt></dl>
 
 <dl><dt><a name="TRE-__getitem__"><strong>__getitem__</strong></a>(self, field)</dt></dl>
 
-<dl><dt><a name="TRE-__init__"><strong>__init__</strong></a>(self, ref, size<font color="#909090">=0</font>)</dt><dd><tt>Create&nbsp;either&nbsp;a&nbsp;new&nbsp;<a href="#TRE">TRE</a>&nbsp;or&nbsp;refer&nbsp;to&nbsp;an&nbsp;existing&nbsp;underlying&nbsp;<a href="#TRE">TRE</a><br>
-The&nbsp;ref&nbsp;parameter&nbsp;is&nbsp;checked</tt></dd></dl>
+<dl><dt><a name="TRE-__init__"><strong>__init__</strong></a>(self, ref, size<font color="#909090">=0</font>)</dt><dd><tt>Create either a new <a href="#TRE">TRE</a> or refer to an existing underlying <a href="#TRE">TRE</a><br>
+The ref parameter is checked</tt></dd></dl>
 
 <dl><dt><a name="TRE-__iter__"><strong>__iter__</strong></a>(self)</dt></dl>
 
@@ -1015,30 +1015,30 @@ Data and other attributes defined here:<br>
 </td></tr></table> <p>
 <table width="100%" cellspacing=0 cellpadding=2 border=0 summary="section">
 <tr bgcolor="#ffc8d8">
-<td colspan=3 valign=bottom>&nbsp;<br>
+<td colspan=3 valign=bottom> <br>
 <font color="#000000" face="helvetica, arial"><a name="TextSegment">class <strong>TextSegment</strong></a>(<a href="nitf.html#RecordSegment">RecordSegment</a>)</font></td></tr>
     
-<tr bgcolor="#ffc8d8"><td rowspan=2><tt>&nbsp;&nbsp;&nbsp;</tt></td>
-<td colspan=2><tt>#NITF&nbsp;<a href="#TextSegment">TextSegment</a>&nbsp;class<br>&nbsp;</tt></td></tr>
-<tr><td>&nbsp;</td>
+<tr bgcolor="#ffc8d8"><td rowspan=2><tt>   </tt></td>
+<td colspan=2><tt>#NITF <a href="#TextSegment">TextSegment</a> class<br> </tt></td></tr>
+<tr><td> </td>
 <td width="100%">Methods defined here:<br>
 <dl><dt><a name="TextSegment-__init__"><strong>__init__</strong></a>(self, ref)</dt></dl>
 
 <hr>
 Methods inherited from <a href="nitf.html#RecordSegment">RecordSegment</a>:<br>
-<dl><dt><a name="TextSegment-__getitem__"><strong>__getitem__</strong></a>(self, key)</dt><dd><tt>Forward&nbsp;to&nbsp;the&nbsp;SubHeader</tt></dd></dl>
+<dl><dt><a name="TextSegment-__getitem__"><strong>__getitem__</strong></a>(self, key)</dt><dd><tt>Forward to the SubHeader</tt></dd></dl>
 
-<dl><dt><a name="TextSegment-__str__"><strong>__str__</strong></a>(self)</dt><dd><tt>Forward&nbsp;to&nbsp;the&nbsp;SubHeader</tt></dd></dl>
+<dl><dt><a name="TextSegment-__str__"><strong>__str__</strong></a>(self)</dt><dd><tt>Forward to the SubHeader</tt></dd></dl>
 
 </td></tr></table> <p>
 <table width="100%" cellspacing=0 cellpadding=2 border=0 summary="section">
 <tr bgcolor="#ffc8d8">
-<td colspan=3 valign=bottom>&nbsp;<br>
+<td colspan=3 valign=bottom> <br>
 <font color="#000000" face="helvetica, arial"><a name="TextSubheader">class <strong>TextSubheader</strong></a>(<a href="nitf.html#Header">Header</a>)</font></td></tr>
     
-<tr bgcolor="#ffc8d8"><td rowspan=2><tt>&nbsp;&nbsp;&nbsp;</tt></td>
-<td colspan=2><tt>#NITF&nbsp;<a href="#TextSubheader">TextSubheader</a>&nbsp;class<br>&nbsp;</tt></td></tr>
-<tr><td>&nbsp;</td>
+<tr bgcolor="#ffc8d8"><td rowspan=2><tt>   </tt></td>
+<td colspan=2><tt>#NITF <a href="#TextSubheader">TextSubheader</a> class<br> </tt></td></tr>
+<tr><td> </td>
 <td width="100%"><dl><dt>Method resolution order:</dt>
 <dd><a href="nitf.html#TextSubheader">TextSubheader</a></dd>
 <dd><a href="nitf.html#Header">Header</a></dd>
@@ -1058,19 +1058,19 @@ Methods inherited from <a href="nitf.html#Header">Header</a>:<br>
 Methods inherited from <a href="nitf.html#FieldHeader">FieldHeader</a>:<br>
 <dl><dt><a name="TextSubheader-__contains__"><strong>__contains__</strong></a>(self, key)</dt></dl>
 
-<dl><dt><a name="TextSubheader-__getitem__"><strong>__getitem__</strong></a>(self, key)</dt><dd><tt>Provide&nbsp;container&nbsp;get</tt></dd></dl>
+<dl><dt><a name="TextSubheader-__getitem__"><strong>__getitem__</strong></a>(self, key)</dt><dd><tt>Provide container get</tt></dd></dl>
 
-<dl><dt><a name="TextSubheader-__setitem__"><strong>__setitem__</strong></a>(self, key, value)</dt><dd><tt>Provide&nbsp;the&nbsp;container&nbsp;'set'&nbsp;functionality</tt></dd></dl>
+<dl><dt><a name="TextSubheader-__setitem__"><strong>__setitem__</strong></a>(self, key, value)</dt><dd><tt>Provide the container 'set' functionality</tt></dd></dl>
 
 <dl><dt><a name="TextSubheader-__str__"><strong>__str__</strong></a>(self)</dt></dl>
 
 </td></tr></table> <p>
 <table width="100%" cellspacing=0 cellpadding=2 border=0 summary="section">
 <tr bgcolor="#ffc8d8">
-<td colspan=3 valign=bottom>&nbsp;<br>
+<td colspan=3 valign=bottom> <br>
 <font color="#000000" face="helvetica, arial"><a name="Writer">class <strong>Writer</strong></a></font></td></tr>
     
-<tr><td bgcolor="#ffc8d8"><tt>&nbsp;&nbsp;&nbsp;</tt></td><td>&nbsp;</td>
+<tr><td bgcolor="#ffc8d8"><tt>   </tt></td><td> </td>
 <td width="100%">Methods defined here:<br>
 <dl><dt><a name="Writer-__del__"><strong>__del__</strong></a>(self)</dt></dl>
 
@@ -1087,10 +1087,10 @@ Methods inherited from <a href="nitf.html#FieldHeader">FieldHeader</a>:<br>
 </td></tr></table></td></tr></table><p>
 <table width="100%" cellspacing=0 cellpadding=2 border=0 summary="section">
 <tr bgcolor="#55aa55">
-<td colspan=3 valign=bottom>&nbsp;<br>
+<td colspan=3 valign=bottom> <br>
 <font color="#ffffff" face="helvetica, arial"><big><strong>Data</strong></big></font></td></tr>
     
-<tr><td bgcolor="#55aa55"><tt>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</tt></td><td>&nbsp;</td>
+<tr><td bgcolor="#55aa55"><tt>      </tt></td><td> </td>
 <td width="100%"><strong>FILE_HEADER_FIELDS</strong> = [{'id': 'FHDR', 'name': 'fileHeader'}, {'id': 'FVER', 'name': 'fileVersion'}, {'id': 'CLEVEL', 'name': 'complianceLevel'}, {'id': 'STYPE', 'name': 'systemType'}, {'id': 'OSTAID', 'name': 'originStationID'}, {'id': 'FDT', 'name': 'fileDateTime'}, {'id': 'FTITLE', 'name': 'fileTitle'}, {'id': 'FSCLAS', 'name': 'classification'}, {'id': 'FSCOP', 'name': 'messageCopyNum'}, {'id': 'FSCPYS', 'name': 'messageNumCopies'}, {'id': 'ENCRYP', 'name': 'encrypted'}, {'id': 'FBKGC', 'name': 'backgroundColor'}, {'id': 'ONAME', 'name': 'originatorName'}, {'id': 'OPHONE', 'name': 'originatorPhone'}, {'id': 'FL', 'name': 'fileLength'}, {'id': 'HL', 'name': 'headerLength'}, {'id': 'NUMI', 'name': 'numImages'}, {'id': 'NUMS', 'name': 'numGraphics'}, {'id': 'NUMX', 'name': 'numLabels'}, {'id': 'NUMT', 'name': 'numTexts'}, ...]<br>
 <strong>IMAGE_SUBHEADER_FIELDS</strong> = [{'id': 'IM', 'name': 'filePartType'}, {'id': 'IID1', 'name': 'imageId'}, {'id': 'IDATIM', 'name': 'imageDateAndTime'}, {'id': 'TGTID', 'name': 'targetId'}, {'id': 'IID2', 'name': 'imageTitle'}, {'id': 'ISCLAS', 'name': 'imageSecurityClass'}, {'id': 'ISORCE', 'name': 'imageSource'}, {'id': 'NROWS', 'name': 'numRows'}, {'id': 'NCOLS', 'name': 'numCols'}, {'id': 'PVTYPE', 'name': 'pixelValueType'}, {'id': 'IREP', 'name': 'imageRepresentation'}, {'id': 'ICAT', 'name': 'imageCategory'}, {'id': 'ABPP', 'name': 'actualBitsPerPixel'}, {'id': 'PJUST', 'name': 'pixelJustification'}, {'id': 'ICORDS', 'name': 'imageCoordinateSystem'}, {'id': 'IGEOLO', 'name': 'cornerCoordinates'}, {'id': 'NICOM', 'name': 'numImageComments'}, {'id': 'IC', 'name': 'imageCompression'}, {'id': 'COMRAT', 'name': 'compressionRate'}, {'id': 'NBANDS', 'name': 'numImageBands'}, ...]<br>
 <strong>NITF_VER_20</strong> = 100<br>
