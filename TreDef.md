@@ -4,7 +4,7 @@
 <h4>TRE</h4>
 
 <br />
-TRE objects represent the Tagged Record Extensions found within a NITF file.  They contain <a href="http://nitro-nitf.sourceforge.net/wikka.php?wakka=FieldDef">Fields</a> which can be added, removed, retrieved or set.  TREs provided the basic capability for extending NITF files.  TREs may be present in any of the headers and subheaders found in the NITF.<br />
+TRE objects represent the Tagged Record Extensions found within a NITF file.  They contain <a href="https://github.com/mdaus/nitro/wiki/FieldDef">Fields</a> which can be added, removed, retrieved or set.  TREs provided the basic capability for extending NITF files.  TREs may be present in any of the headers and subheaders found in the NITF.<br />
 <br />
 <h5>TRE Handler Interface </h5>
 
