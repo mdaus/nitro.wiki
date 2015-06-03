@@ -1,5 +1,5 @@
-<div class="code" style="font-family: monospace;">headerTREs = record.<span class="me1">header</span>.<span class="me1">getXHD</span><span class="br0">&#40;</span><span class="br0">&#41;</span><br />
-<span class="kw1">for</span> tre <span class="kw1">in</span> headerTREs:<br />
+<div class="code" style="font-family: monospace>headerTREs = record.<span class="me1">header</span>.<span class="me1">getXHD</span><span class="br0">&#40;</span><span class="br0">&#41;</span><br />
+<span class="kw1">for</span> tre <span class="kw1">in</span> headerTREs: <br />
 &nbsp; &nbsp; <span class="kw1">print</span> <span class="st0">' --- TRE [%s] ---'</span> % tre.<span class="me1">getTag</span><span class="br0">&#40;</span><span class="br0">&#41;</span></div>
 <!--end GeSHi-->
 <form action="http://nitro-nitf.sourceforge.net/wikka.php?wakka=IterExtensions15Python/grabcode" method="post" id="form_61092f4ded">
