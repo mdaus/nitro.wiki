@@ -2,7 +2,7 @@
 <div class="page">
 The term 'record,' suggests a structure containing a representation of all of the necessary components of a transaction. The Record in NITRO stores the meta-data contained in the NITF. When the NITRO Reader object loads a file, it places meta-data in the Record. Likeweise, when we take our in-memory structures and transfer them back to file, using our writer, the representation we choose is the NITF Record. Here are the key components of a Record:<br />
 <br />
-<ul><li> <a href="http://nitro-nitf.sourceforge.net/wikka.php?wakka=FileHeaderDef">File Header Representation</a>
+<ul><li> <a href="https://github.com/mdaus/nitro/wiki/FileHeaderDef">File Header Representation</a>
 </li><li> <a href="http://nitro-nitf.sourceforge.net/wikka.php?wakka=ImageSegmentDef">Image Section Containing Multiple Segments</a>
 </li><li> <a class="missingpage" href="http://nitro-nitf.sourceforge.net/wikka.php?wakka=GraphicSegmentDef/edit" title="Create this page">Graphics Section Containing Multiple Segments</a>
 </li><li> <a class="missingpage" href="http://nitro-nitf.sourceforge.net/wikka.php?wakka=TextSegmentDef/edit" title="Create this page">Text Section Containing Multiple Segments</a>
