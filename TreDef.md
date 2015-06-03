@@ -9,7 +9,7 @@ TRE objects represent the Tagged Record Extensions found within a NITF file.  Th
 <h5>TRE Handler Interface </h5>
 
 <br />
-The TRE manages access to parsed data handled by its associated plug-in.  If no suitable plug-in is found, the default handler will be used.  It is up to the plug-in to handle how this data is stored, but currently the default implementation for most of the plug-ins uses a <a href="http://nitro-nitf.sourceforge.net/wikka.php?wakka=HashTableDef">hash table</a> internally.<br />
+The TRE manages access to parsed data handled by its associated plug-in.  If no suitable plug-in is found, the default handler will be used.  It is up to the plug-in to handle how this data is stored, but currently the default implementation for most of the plug-ins uses a <a href="https://github.com/mdaus/nitro/wiki/HashTableDef">hash table</a> internally.<br />
 <br />
 If you want to define your own TRE plug-in you simply have to fulfill the Handler interface. Copied below are the methods and documentation from the header file containing the definitions.<br />
 <br />
