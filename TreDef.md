@@ -1,12 +1,5 @@
 
 <body  >
-<div class="header">
-	<h2><a id="homepage_link" href="http://nitro-nitf.sourceforge.net/wikka.php?wakka=HomePage">NITRO Wiki</a> : <a href="http://nitro-nitf.sourceforge.net/wikka.php?wakka=TreDef/backlinks" title="Display a list of pages linking to TreDef">TreDef</a></h2>
-	<a href="http://nitro-nitf.sourceforge.net/wikka.php?wakka=HomePage">HomePage</a> ::
-	<a href="http://nitro-nitf.sourceforge.net/wikka.php?wakka=CategoryCategory">Categories</a> :: <a href="http://nitro-nitf.sourceforge.net/wikka.php?wakka=PageIndex">PageIndex</a> ::  <a href="http://nitro-nitf.sourceforge.net/wikka.php?wakka=RecentChanges">RecentChanges</a> :: <a href="http://nitro-nitf.sourceforge.net/wikka.php?wakka=RecentlyCommented">RecentlyCommented</a> :: <a href="http://nitro-nitf.sourceforge.net/wikka.php?wakka=UserSettings">Login/Register</a> 	
-</div>
-
-<!--starting page content-->
 <div class="page">
 <h4>TRE</h4>
 
