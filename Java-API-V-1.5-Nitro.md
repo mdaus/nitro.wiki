@@ -86,7 +86,7 @@ Package nitf
  image subheader.</TD>
 </TR>
 <TR BGCOLOR="white" CLASS="TableRowColor">
-<TD WIDTH="15%"><B><A HREF="../nitf/BandSource.html" title="class in nitf">BandSource</A></B></TD>
+<TD WIDTH="15%"><B><A HREF="https://github.com/mdaus/nitro/wiki/BandSource-Java-1.5" title="class in nitf">BandSource</A></B></TD>
 <TD>Represents a source of an image band</TD>
 </TR>
 <TR BGCOLOR="white" CLASS="TableRowColor">
