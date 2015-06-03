@@ -11,7 +11,7 @@ This page contains snippets of code, and sometimes mini-tutorials showing how to
 <br />
 <ul><li> Reading an image from a NITF file
 <ul><li> 1.5/2.0 <a href="https://github.com/mdaus/nitro/wiki/ReadImage15C">C</a>
-</li><li> 1.5 <a href="http://nitro-nitf.sourceforge.net/wikka.php?wakka=ReadImage15Java">Java</a>, <a href="http://nitro-nitf.sourceforge.net/wikka.php?wakka=ReadImage15Python">Python</a>
+</li><li> 1.5 <a href="https://github.com/mdaus/nitro/wiki/ReadImage15Java">Java</a>, <a href="http://nitro-nitf.sourceforge.net/wikka.php?wakka=ReadImage15Python">Python</a>
 </li></ul></li></ul><div class="indent"><br />
 </div><ul><li> Writing a NITF file from scratch <strong><em>(New)</em></strong>
 <ul><li> 1.5/2.0 <a href="http://nitro-nitf.sourceforge.net/wikka.php?wakka=WriteNITF20C">C</a>
