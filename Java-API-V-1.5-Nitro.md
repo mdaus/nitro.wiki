@@ -81,7 +81,7 @@ Package nitf
 <B>Class Summary</B></FONT></TH>
 </TR>
 <TR BGCOLOR="white" CLASS="TableRowColor">
-<TD WIDTH="15%"><B><A HREF="../nitf/BandInfo.html" title="class in nitf">BandInfo</A></B></TD>
+<TD WIDTH="15%"><B><A HREF="https://github.com/mdaus/nitro/wiki/BandInfo-Java-1.5" title="class in nitf">BandInfo</A></B></TD>
 <TD>A representation of the image band information that is recorded in the NITF
  image subheader.</TD>
 </TR>
