@@ -6,7 +6,7 @@ This page contains snippets of code, and sometimes mini-tutorials showing how to
 <h5>Listing</h5>
 
 <ul><li> Read in a NITF <a href="https://github.com/mdaus/nitro/wiki/RecordDef">Record</a>
-<ul><li> 1.5/2.0 <a href="http://nitro-nitf.sourceforge.net/wikka.php?wakka=ReadRecord15C">C</a>
+<ul><li> 1.5/2.0 <a href="https://github.com/mdaus/nitro/wiki/ReadRecord15C">C</a>
 </li><li> 1.5 <a href="http://nitro-nitf.sourceforge.net/wikka.php?wakka=ReadRecord15Java">Java</a>, <a href="http://nitro-nitf.sourceforge.net/wikka.php?wakka=ReadRecord15Python">Python</a></li></ul></li></ul>
 <br />
 <ul><li> Reading an image from a NITF file
