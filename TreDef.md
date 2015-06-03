@@ -1,18 +1,4 @@
-<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "http://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
-<html xmlns="http://www.w3.org/1999/xhtml">
-<head>
-	<title>NITRO Wiki: TRE</title>
-	<base href="http://nitro-nitf.sourceforge.net/" />
-		<meta http-equiv="Content-Type" content="text/html; charset=iso-8859-1" />
-	<meta name="keywords" content="" />
-	<meta name="description" content="" />
-	<link rel="stylesheet" type="text/css" href="css/wikka.css?1.1.6.4" />
-	<link rel="stylesheet" type="text/css" href="css/print.css" media="print" />
-	<link rel="icon" href="images/favicon.ico" type="image/x-icon" />
-	<link rel="shortcut icon" href="images/favicon.ico" type="image/x-icon" />
-	<link rel="alternate" type="application/rss+xml" title="NITRO Wiki: revisions for TreDef (RSS)" href="http://nitro-nitf.sourceforge.net/wikka.php?wakka=TreDef/revisions.xml" />
-	<link rel="alternate" type="application/rss+xml" title="NITRO Wiki: recently edited pages (RSS)" href="http://nitro-nitf.sourceforge.net/wikka.php?wakka=TreDef/recentchanges.xml" />
-</head>
+
 <body  >
 <div class="header">
 	<h2><a id="homepage_link" href="http://nitro-nitf.sourceforge.net/wikka.php?wakka=HomePage">NITRO Wiki</a> : <a href="http://nitro-nitf.sourceforge.net/wikka.php?wakka=TreDef/backlinks" title="Display a list of pages linking to TreDef">TreDef</a></h2>
