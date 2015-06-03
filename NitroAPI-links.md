@@ -1,5 +1,4 @@
 <head>
-	<title>NITRO Wiki: NITRO API Documentation</title>
 	<base href="http://nitro-nitf.sourceforge.net/" />
 		<meta http-equiv="Content-Type" content="text/html; charset=iso-8859-1" />
 	<meta name="keywords" content="" />
@@ -13,8 +12,8 @@
 </head>
 <body  >
 <div class="header">
-	<h2><a id="homepage_link" href="http://nitro-nitf.sourceforge.net/wikka.php?wakka=HomePage">NITRO Wiki</a> : <a href="http://nitro-nitf.sourceforge.net/wikka.php?wakka=NitroAPI/backlinks" title="Display a list of pages linking to NitroAPI">NitroAPI</a></h2>
-	<a href="http://nitro-nitf.sourceforge.net/wikka.php?wakka=HomePage">HomePage</a> ::
+	<h2><a id="homepage_link" href="https://github.com/mdaus/nitro/wiki">NITRO Wiki</a> : <a href="http://nitro-nitf.sourceforge.net/wikka.php?wakka=NitroAPI/backlinks" title="Display a list of pages linking to NitroAPI">NitroAPI</a></h2>
+	<a href="https://github.com/mdaus/nitro/wiki">HomePage</a> ::
 	<a href="http://nitro-nitf.sourceforge.net/wikka.php?wakka=CategoryCategory">Categories</a> :: <a href="http://nitro-nitf.sourceforge.net/wikka.php?wakka=PageIndex">PageIndex</a> ::  <a href="http://nitro-nitf.sourceforge.net/wikka.php?wakka=RecentChanges">RecentChanges</a> :: <a href="http://nitro-nitf.sourceforge.net/wikka.php?wakka=RecentlyCommented">RecentlyCommented</a> :: <a href="http://nitro-nitf.sourceforge.net/wikka.php?wakka=UserSettings">Login/Register</a> 	
 </div>
 
