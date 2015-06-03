@@ -27,7 +27,7 @@ This page contains snippets of code, and sometimes mini-tutorials showing how to
 </li></ul></li></ul><div class="indent"><br />
 </div><ul><li> Getting and manipulating fields
 <ul><li> 1.5 <a href="https://github.com/mdaus/nitro/wiki/GetField15C">C</a>, <a href="https://github.com/mdaus/nitro/wiki/GetField15Java">Java</a>, <a href="https://github.com/mdaus/nitro/wiki/ReadImage15Python">Python</a>
-</li><li> 2.0 <a href="http://nitro-nitf.sourceforge.net/wikka.php?wakka=GetField20C">C</a>, <a class="missingpage" href="http://nitro-nitf.sourceforge.net/wikka.php?wakka=GetField20Java/edit" title="Create this page">Java</a>
+</li><li> 2.0 <a href="https://github.com/mdaus/nitro/wiki/ReadField20C">C</a>, <a class="missingpage" href="http://nitro-nitf.sourceforge.net/wikka.php?wakka=GetField20Java/edit" title="Create this page">Java</a>
 </li><li> 2.5 (Includes Date-times/Geo-corners) <a class="missingpage" href="http://nitro-nitf.sourceforge.net/wikka.php?wakka=GetField25C/edit" title="Create this page">C</a>, <a class="missingpage" href="http://nitro-nitf.sourceforge.net/wikka.php?wakka=GetField25Cpp/edit" title="Create this page">&quot;&quot;C++&quot;&quot;</a> <a class="missingpage" href="http://nitro-nitf.sourceforge.net/wikka.php?wakka=GetField25Java/edit" title="Create this page">Java</a> <a class="missingpage" href="http://nitro-nitf.sourceforge.net/wikka.php?wakka=GetField25Python/edit" title="Create this page">Python</a></li></ul></li></ul>
  <br />
 <ul><li> Setting and manipulating <a href="https://github.com/mdaus/nitro/wiki/FieldDef">Fields</a>
