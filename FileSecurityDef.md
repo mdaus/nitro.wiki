@@ -1,0 +1,1 @@
+This object contains the security info for a given sub-header. One of these can be found in each section in the NITF. Since 2.0 and 2.1 have different security sections, a public API method is included to resize for a different version. When the Reader is used to parse a file, these fields are resized to the instance of the NITF being parsed. 
