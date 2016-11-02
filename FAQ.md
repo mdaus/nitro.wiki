@@ -33,7 +33,7 @@ Make sure to first read the page on [Building With Waf](http://nitro-nitf.source
 
 • **How do I build my code against NITRO within Visual Studio?**
 
-See ]Building with Visual Studio](http://nitro-nitf.sourceforge.net/wikka.php?wakka=BuildingVisualStudio) for detailed information.
+See [Building with Visual Studio](http://nitro-nitf.sourceforge.net/wikka.php?wakka=BuildingVisualStudio) for detailed information.
 
 • **How do I build NITRO on Darwin?**
 
